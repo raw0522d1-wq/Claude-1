@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ken Cook Soulfood</title>
+<meta name="description" content="Ken Cook Soulfood — scratch-made soul food plates, sides, desserts and catering, cooked with love by Chef Ken.">
+<meta property="og:title" content="Ken Cook Soulfood">
+<meta property="og:description" content="Scratch-made soul food plates, sides, desserts and catering.">
+<meta name="theme-color" content="#2b1a12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf5ec; --bg2:#f3e7d6; --ink:#2b1a12; --muted:#6e5646;
+  --brand:#b4441b; --brand-d:#8e3312; --gold:#e3a23b; --green:#3f6b3a;
+  --card:#fffaf3; --line:#e5d4bd; --shadow:0 10px 30px rgba(43,26,18,.12);
+  --radius:18px; --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Abril Fatface",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:.3px}
+.script{font-family:"Caveat",cursive;color:var(--brand);font-size:1.6rem;line-height:1}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:700 1rem "DM Sans",sans-serif;padding:14px 24px;border-radius:999px;text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(180,68,27,.35)}
+.btn-primary:hover{background:var(--brand-d)}
+.btn-ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.btn-gold{background:var(--gold);color:var(--ink)}
+svg.i{width:20px;height:20px;flex:none}
+
+/* ---------- announcement + sticky header ---------- */
+.ticker{background:var(--ink);color:#f7e6cf;font-size:.9rem;overflow:hidden;white-space:nowrap}
+.ticker-track{display:inline-block;padding:8px 0;animation:tick 35s linear infinite}
+.ticker span{margin:0 28px}
+.ticker b{color:var(--gold)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(251,245,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:box-shadow .2s,border-color .2s}
+header.nav.scrolled{box-shadow:0 4px 20px rgba(43,26,18,.08);border-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-mark{width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-family:"Abril Fatface",serif;font-size:1.25rem}
+.logo-text{font-family:"Abril Fatface",serif;font-size:1.3rem;line-height:1;white-space:nowrap}
+.logo-text small{display:block;font-family:"DM Sans";font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{text-decoration:none;font-weight:500;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--brand);transition:width .2s}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.status-pill{font-size:.8rem;font-weight:700;padding:6px 12px;border-radius:999px;background:#e9e1d4;color:var(--muted);white-space:nowrap}
+.status-pill.open{background:#dcebd6;color:var(--green)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+@media (max-width:900px){
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--bg);flex-direction:column;padding:20px;gap:18px;border-bottom:1px solid var(--line)}
+  .nav-links.open{display:flex}
+  .burger{display:block}
+  .nav-cta .btn{display:none}
+  .logo-text{font-size:1.1rem}.logo-mark{width:38px;height:38px}.nav-in{gap:8px}
+  .status-pill{font-size:.72rem;padding:5px 9px}
+}
+html,body{overflow-x:clip}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 500px at 85% 10%,#f6d9b0 0%,transparent 60%),var(--bg)}
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:70px 20px 90px}
+.hero h1{font-size:clamp(2.8rem,6.5vw,5.4rem);margin:10px 0 18px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:520px;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-badges{display:flex;gap:22px;margin-top:34px;flex-wrap:wrap}
+.hero-badges div{font-size:.9rem;color:var(--muted)}
+.hero-badges b{display:block;font-family:"Abril Fatface";font-size:1.6rem;color:var(--ink)}
+.plate{position:relative;aspect-ratio:1;max-width:480px;margin-left:auto;width:100%}
+.plate-disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff 0 56%,#efe3d2 57% 62%,#fff 63% 70%,#e7d6c0 71% 100%);box-shadow:0 30px 60px rgba(43,26,18,.25);animation:spin 60s linear infinite}
+.plate-photo{position:absolute;inset:9%;border-radius:50%;overflow:hidden;background-size:cover;background-position:center}
+.plate-food{position:absolute;inset:14%;border-radius:50%;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;overflow:hidden;transform:rotate(-12deg)}
+.plate-food i{display:block}
+.plate-food i:nth-child(1){background:radial-gradient(circle at 60% 60%,#c06a1f,#7a3a10)}
+.plate-food i:nth-child(2){background:radial-gradient(circle,#f2c94c 0 18%,#e8b53a 19% 100%)}
+.plate-food i:nth-child(3){background:repeating-radial-gradient(circle at 30% 30%,#3e6b2c 0 6px,#2f5520 6px 12px)}
+.plate-food i:nth-child(4){background:radial-gradient(circle,#f7e3a4 0 30%,#e9c46a 31% 100%)}
+.sticker{position:absolute;background:var(--gold);color:var(--ink);border-radius:50%;width:120px;height:120px;display:grid;place-items:center;text-align:center;font-weight:700;line-height:1.1;font-size:.9rem;transform:rotate(-12deg);box-shadow:var(--shadow);top:-6px;left:-10px}
+.sticker b{font-family:"Abril Fatface";font-size:1.5rem;display:block;font-weight:400}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:900px){.hero-in{grid-template-columns:1fr;padding:40px 20px 60px}.plate{max-width:340px;margin:10px auto 0}}
+
+/* ---------- special banner ---------- */
+.special{background:var(--brand);color:#fff}
+.special-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 20px;flex-wrap:wrap}
+.special .script{color:#ffd99a}
+.special h3{font-size:1.8rem}
+.special p{opacity:.9}
+
+/* ---------- sections ---------- */
+section.block{padding:90px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 46px}
+.sec-head h2{font-size:clamp(2.2rem,4.5vw,3.4rem);margin:6px 0 12px}
+.sec-head p{color:var(--muted)}
+
+/* ---------- menu ---------- */
+.menu-tabs{position:sticky;top:72px;z-index:20;background:var(--bg);display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:12px 0;margin-bottom:28px}
+.tab{flex:none;border:2px solid var(--line);background:var(--card);padding:10px 20px;border-radius:999px;font:700 .95rem "DM Sans";cursor:pointer;color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.dish{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.dish:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.dish-img{height:170px;background-size:cover;background-position:center;position:relative;display:grid;place-items:center}
+.dish-img .ph{font-family:"Abril Fatface";font-size:2.6rem;color:rgba(255,255,255,.85)}
+.dish-tag{position:absolute;top:12px;left:12px;background:#fff;color:var(--brand);font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.5px}
+.dish-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.dish-top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.dish h3{font-size:1.35rem}
+.price{font-weight:700;color:var(--brand);font-size:1.1rem;white-space:nowrap}
+.dish p{color:var(--muted);font-size:.95rem;margin:6px 0 16px;flex:1}
+.add{align-self:flex-start;background:var(--bg2);border:0;border-radius:999px;padding:8px 16px;font:700 .9rem "DM Sans";cursor:pointer;color:var(--ink)}
+.add:hover{background:var(--gold)}
+
+/* ---------- plate builder ---------- */
+.builder{background:var(--ink);color:#f7e6cf;border-radius:28px;padding:50px;display:grid;grid-template-columns:1fr 340px;gap:40px}
+.builder h2{color:#fff;font-size:2.6rem;margin-bottom:8px}
+.builder .script{color:var(--gold)}
+.step{margin-top:26px}
+.step h4{font-size:.85rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:transparent;color:#f7e6cf;border:1.5px solid #6b5142;padding:9px 16px;border-radius:999px;cursor:pointer;font:500 .95rem "DM Sans"}
+.chip.on{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+.summary{position:sticky;top:150px;align-self:start;background:#3a251b;border-radius:20px;padding:26px}
+.summary h3{color:#fff;font-size:1.5rem;margin-bottom:12px}
+.summary ul{list-style:none;margin-bottom:16px;min-height:90px}
+.summary li{padding:6px 0;border-bottom:1px dashed #6b5142;font-size:.95rem}
+.summary .total{display:flex;justify-content:space-between;font-weight:700;font-size:1.2rem;margin-bottom:16px;color:#fff}
+.summary .btn{width:100%;justify-content:center}
+@media (max-width:900px){.builder{grid-template-columns:1fr;padding:30px 22px}.summary{position:static}}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about-photo{aspect-ratio:4/5;border-radius:24px;background:linear-gradient(160deg,#c46a3a,#5b2a14);position:relative;overflow:hidden;box-shadow:var(--shadow);background-size:cover;background-position:center}
+.about-photo .ph{position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.9);font-family:"Abril Fatface";font-size:6rem}
+.about-photo .cap{position:absolute;left:18px;bottom:18px;background:#fff;color:var(--ink);padding:10px 16px;border-radius:12px;font-weight:700}
+.about h2{font-size:clamp(2.2rem,4vw,3.2rem);margin:6px 0 18px}
+.about p{color:var(--muted);margin-bottom:16px;font-size:1.05rem}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.values div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:.9rem;color:var(--muted)}
+.values b{display:block;color:var(--ink);font-size:1rem;margin-bottom:2px}
+@media (max-width:900px){.about{grid-template-columns:1fr;gap:30px}.values{grid-template-columns:1fr}}
+
+/* ---------- reviews ---------- */
+.reviews{background:var(--bg2)}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.review{background:var(--card);border-radius:var(--radius);padding:26px;border:1px solid var(--line)}
+.stars{color:var(--gold);letter-spacing:2px;font-size:1.1rem}
+.review p{margin:12px 0 16px;font-size:1.05rem}
+.review cite{font-style:normal;font-weight:700;color:var(--muted);font-size:.9rem}
+
+/* ---------- catering ---------- */
+.cater{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.cater h2{font-size:clamp(2.2rem,4vw,3.2rem);margin:6px 0 16px}
+.cater ul{list-style:none;margin:18px 0}
+.cater li{padding:8px 0 8px 30px;position:relative;color:var(--muted)}
+.cater li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+form.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow)}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-weight:700;font-size:.85rem;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand)}
+form.card .btn{margin-top:18px;width:100%;justify-content:center}
+@media (max-width:900px){.cater{grid-template-columns:1fr}.f-row{grid-template-columns:1fr}}
+
+/* ---------- visit ---------- */
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:30px}
+.info-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.info-card h3{font-size:1.6rem;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 20px}
+.hours td{padding:8px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:500}
+.hours tr.today td{color:var(--brand);font-weight:700}
+.info-line{display:flex;gap:10px;align-items:flex-start;margin:10px 0;color:var(--muted)}
+.info-line a{color:var(--ink);font-weight:700;text-decoration:none}
+.map{border-radius:22px;overflow:hidden;min-height:380px;border:1px solid var(--line);background:var(--bg2)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+@media (max-width:900px){.visit{grid-template-columns:1fr}}
+
+/* ---------- faq ---------- */
+.faq{max-width:780px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--brand);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#d9c6b0;padding:60px 0 120px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin-bottom:12px}
+footer a{text-decoration:none;display:block;padding:3px 0}
+footer a:hover{color:var(--gold)}
+.socials{display:flex;gap:10px;margin-top:14px}
+.socials a{width:42px;height:42px;border-radius:50%;background:#3a251b;display:grid;place-items:center}
+.copy{border-top:1px solid #4a3326;margin-top:40px;padding-top:20px;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:900px){.foot{grid-template-columns:1fr}}
+
+/* ---------- sticky mobile action bar ---------- */
+.actionbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--ink);padding:8px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.actionbar a{display:flex;flex-direction:column;align-items:center;gap:2px;color:#f7e6cf;text-decoration:none;font-size:.78rem;font-weight:700;padding:8px 4px;border-radius:14px}
+.actionbar a.main{background:var(--brand);color:#fff}
+@media (max-width:900px){.actionbar{display:grid}}
+
+/* ---------- floating order cart (desktop) ---------- */
+.cart{position:fixed;right:22px;bottom:22px;z-index:55;background:var(--brand);color:#fff;border-radius:999px;padding:14px 22px;font-weight:700;box-shadow:0 10px 30px rgba(180,68,27,.45);display:none;align-items:center;gap:10px;cursor:pointer;border:0;font-family:inherit;font-size:1rem}
+.cart.show{display:flex}
+.cart .count{background:#fff;color:var(--brand);border-radius:999px;min-width:26px;height:26px;display:grid;place-items:center;font-size:.85rem}
+@media (max-width:900px){.cart{bottom:96px;right:16px}.menu-tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px 28px;padding:12px 20px}}
+@media (max-width:420px){.cart>span:first-child{display:none}.status-pill{display:none}}
+.drawer-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:70;display:none}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);z-index:71;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column}
+.drawer.open{transform:none}.drawer-bg.open{display:block}
+.drawer header{padding:22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.drawer header h3{font-size:1.6rem}
+.drawer .items{flex:1;overflow:auto;padding:10px 22px}
+.drawer .row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px dashed var(--line);gap:10px}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:700}
+.drawer footer{background:none;color:inherit;padding:22px;border-top:1px solid var(--line)}
+.drawer footer .btn{width:100%;justify-content:center;margin-top:10px}
+.x{background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--ink)}
+.note{font-size:.85rem;color:var(--muted)}
+
+.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;opacity:0;transition:.25s;z-index:80;pointer-events:none;font-weight:500}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media (max-width:900px){.toast{bottom:auto;top:84px;width:max-content;max-width:calc(100% - 32px);text-align:center}}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo" aria-label="Home">
+      <span class="logo-mark">K</span>
+      <span class="logo-text" id="brandName">Ken Cook<small>Soulfood</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#plate">Build a Plate</a></li>
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#catering">Catering</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <div class="nav-cta">
+      <span class="status-pill" id="statusPill">Checking hours…</span>
+      <a class="btn btn-primary" href="#menu">Order Now</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="reveal">
+        <span class="script">Cooked low, slow &amp; with love</span>
+        <h1>Real <em>soul food</em>,<br>made from scratch.</h1>
+        <p class="lead" id="heroLead"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">See the Menu</a>
+          <a class="btn btn-ghost" id="heroCall" href="#">
+            <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call to Order
+          </a>
+        </div>
+        <div class="hero-badges">
+          <div><b>100%</b>Scratch made</div>
+          <div><b>Family</b>Recipes</div>
+          <div><b>Catering</b>Any size crowd</div>
+        </div>
+      </div>
+      <div class="plate reveal" aria-hidden="true">
+        <div class="plate-disc"></div>
+        <div class="plate-photo" id="heroPhoto"><div class="plate-food"><i></i><i></i><i></i><i></i></div></div>
+        <div class="sticker"><span><b>Sunday</b>Dinner<br>every day</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="special">
+    <div class="wrap special-in">
+      <div>
+        <span class="script" id="specialDay">Today's Special</span>
+        <h3 id="specialName"></h3>
+        <p id="specialDesc"></p>
+      </div>
+      <button class="btn btn-gold" id="specialAdd">Add to Order</button>
+    </div>
+  </div>
+
+  <section class="block" id="menu">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="script">What's cookin'</span>
+        <h2>The Menu</h2>
+        <p>Every plate comes hot, generous and made the way Big Mama taught us. Tap “Add” to start your order.</p>
+      </div>
+      <div class="menu-tabs" role="tablist" id="tabs"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <section class="block" id="plate" style="padding-top:0">
+    <div class="wrap">
+      <div class="builder reveal">
+        <div>
+          <span class="script">Your way</span>
+          <h2>Build Your Plate</h2>
+          <p>Pick a meat, choose two sides, grab your bread. We'll have it hot and ready.</p>
+          <div class="step"><h4>1 · Choose your meat</h4><div class="chips" id="pMeat"></div></div>
+          <div class="step"><h4>2 · Pick 2 sides</h4><div class="chips" id="pSides"></div></div>
+          <div class="step"><h4>3 · Bread</h4><div class="chips" id="pBread"></div></div>
+        </div>
+        <aside class="summary">
+          <h3>Your Plate</h3>
+          <ul id="pSummary"><li style="opacity:.6">Start picking…</li></ul>
+          <div class="total"><span>Total</span><span id="pTotal">$0.00</span></div>
+          <button class="btn btn-gold" id="pAdd" disabled>Add Plate to Order</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about" style="background:var(--card)">
+    <div class="wrap about">
+      <div class="about-photo reveal" id="aboutPhoto"><div class="ph">K</div><span class="cap" id="chefCap">Chef Ken</span></div>
+      <div class="reveal">
+        <span class="script">Our story</span>
+        <h2 id="aboutTitle"></h2>
+        <div id="aboutBody"></div>
+        <div class="values">
+          <div><b>From scratch</b>No shortcuts, no cans, no microwaves.</div>
+          <div><b>Family recipes</b>Passed down and perfected.</div>
+          <div><b>Community</b>Feeding the neighborhood first.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="script">Don't take our word for it</span>
+        <h2>Folks Keep Coming Back</h2>
+      </div>
+      <div class="review-grid" id="reviewGrid"></div>
+    </div>
+  </section>
+
+  <section class="block" id="catering">
+    <div class="wrap cater">
+      <div class="reveal">
+        <span class="script">Feeding a crowd?</span>
+        <h2>Catering &amp; Big Orders</h2>
+        <p style="color:var(--muted)">Family reunions, church dinners, office lunches, repasts, birthdays and game days. We bring the soul, you bring the people.</p>
+        <ul>
+          <li>Pans of meats &amp; sides by the half or full tray</li>
+          <li>Pickup or delivery, set up available</li>
+          <li>Custom menus for any budget</li>
+          <li>Plates boxed individually on request</li>
+        </ul>
+        <p class="note">Please give us at least 48 hours' notice for catering orders.</p>
+      </div>
+      <form class="card reveal" id="caterForm">
+        <h3 style="font-size:1.6rem">Request a Quote</h3>
+        <div class="f-row">
+          <div><label for="cName">Name</label><input id="cName" required></div>
+          <div><label for="cPhone">Phone</label><input id="cPhone" type="tel" required></div>
+        </div>
+        <div class="f-row">
+          <div><label for="cDate">Event date</label><input id="cDate" type="date" required></div>
+          <div><label for="cGuests">Guests</label><input id="cGuests" type="number" min="5" placeholder="50" required></div>
+        </div>
+        <label for="cType">Event type</label>
+        <select id="cType"><option>Family gathering</option><option>Church event</option><option>Office lunch</option><option>Repast</option><option>Birthday / party</option><option>Other</option></select>
+        <label for="cMsg">What are you craving?</label>
+        <textarea id="cMsg" rows="3" placeholder="Fried chicken, mac &amp; cheese, greens…"></textarea>
+        <button class="btn btn-primary" type="submit">Send Request</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="block" id="visit" style="background:var(--bg2)">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="script">Come hungry</span>
+        <h2>Visit Us</h2>
+      </div>
+      <div class="visit">
+        <div class="info-card reveal">
+          <h3>Hours</h3>
+          <table class="hours" id="hoursTable"></table>
+          <div class="info-line"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span id="addr"></span></div>
+          <div class="info-line"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a id="phoneLink" href="#"></a></div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+            <a class="btn btn-primary" id="dirBtn" target="_blank" rel="noopener">Get Directions</a>
+            <a class="btn btn-ghost" id="fbBtn" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+        <div class="map reveal" id="map"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="script">Good to know</span><h2>Questions</h2></div>
+      <div class="faq reveal" id="faqList"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="logo" style="margin-bottom:14px"><span class="logo-mark">K</span><span class="logo-text" style="color:#fff">Ken Cook<small style="color:#b79c84">Soulfood</small></span></div>
+        <p id="footTag" style="max-width:340px"></p>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div><h4>Explore</h4><a href="#menu">Menu</a><a href="#plate">Build a Plate</a><a href="#catering">Catering</a><a href="#faq">FAQ</a></div>
+      <div><h4>Contact</h4><a id="footPhone" href="#"></a><span id="footAddr" style="display:block;padding:3px 0"></span></div>
+    </div>
+    <div class="copy"><span>© <span id="yr"></span> Ken Cook Soulfood. All rights reserved.</span><span>Made with love &amp; seasoning.</span></div>
+  </div>
+</footer>
+
+<button class="cart" id="cartBtn" aria-label="View order"><span>Your Order</span><span class="count" id="cartCount">0</span><span id="cartTotal">$0.00</span></button>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a id="barCall" href="#"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="main" href="#menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11h18M5 11a7 7 0 0 1 14 0M4 15h16l-1 4H5z"/></svg>Order</a>
+  <a id="barDir" target="_blank" rel="noopener" href="#"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Directions</a>
+</nav>
+
+<div class="drawer-bg" id="drawerBg"></div>
+<aside class="drawer" id="drawer" aria-label="Your order">
+  <header><h3>Your Order</h3><button class="x" id="closeDrawer" aria-label="Close">×</button></header>
+  <div class="items" id="drawerItems"></div>
+  <footer>
+    <div class="total" style="display:flex;justify-content:space-between;font-weight:700;font-size:1.2rem"><span>Subtotal</span><span id="drawerTotal">$0.00</span></div>
+    <label for="oName">Name for the order</label><input id="oName" placeholder="Your name">
+    <label for="oTime">Pickup time</label><input id="oTime" type="time">
+    <a class="btn btn-primary" id="textOrder" href="#">Text Order to Ken</a>
+    <a class="btn btn-ghost" id="callOrder" href="#">Or Call It In</a>
+    <p class="note" style="margin-top:10px">Pay at pickup. Prices and availability may change daily.</p>
+  </footer>
+</aside>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* =====================================================================
+   EDIT EVERYTHING HERE — all business details live in this one object.
+   Items marked TODO need the owner's real info before going live.
+   Photos: set any `img` to a URL or a file in an /images folder.
+   ===================================================================== */
+const SITE = {
+  name: "Ken Cook Soulfood",
+  chef: "Chef Ken",                                   // TODO confirm how owner wants to be credited
+  phone: "(555) 555-0123",                            // TODO real phone
+  sms:   "5555550123",                                // TODO number that receives text orders
+  email: "orders@kencooksoulfood.com",                // TODO real email (catering requests go here)
+  address: "123 Main Street, Your City, ST 00000",    // TODO real address
+  facebook: "https://www.facebook.com/KenCookSoulfood",
+  instagram: "",                                      // optional
+  heroLead: "Fried chicken that crackles, mac & cheese that stretches, greens that taste like Sunday at Grandma's. Ken Cook Soulfood is home cooking for the whole neighborhood.",
+  heroImg: "",                                        // TODO e.g. "images/hero-plate.jpg"
+  aboutImg: "",                                       // TODO photo of Ken
+  aboutTitle: "Cooking is how we love on people.",
+  aboutBody: [
+    "Ken Cook Soulfood started the way the best food does: in a family kitchen, feeding whoever walked through the door. Word got around, plates started selling, and the rest is history.",
+    "Every meat is seasoned overnight, every side is made fresh that morning, and every plate leaves the kitchen the way we'd serve it to our own family."
+  ],
+  // 0 = Sunday … 6 = Saturday. Use null for closed. 24h "HH:MM".
+  hours: {                                            // TODO real hours
+    0: ["12:00","18:00"], 1: null, 2: ["11:00","19:00"], 3: ["11:00","19:00"],
+    4: ["11:00","19:00"], 5: ["11:00","21:00"], 6: ["11:00","21:00"]
+  },
+  // Daily specials keyed by weekday (0–6); falls back to `default`.
+  specials: {                                         // TODO real specials
+    default: {name:"Smothered Pork Chop Plate", desc:"Tender chop in onion gravy with two sides and cornbread.", price:16},
+    3: {name:"Wing Wednesday", desc:"6 fried wings, fries and a slice of pound cake.", price:13},
+    5: {name:"Fish Fry Friday", desc:"Golden whiting, spaghetti, coleslaw and white bread.", price:15},
+    0: {name:"Sunday Dinner", desc:"Baked chicken, dressing, greens, yams and a roll.", price:18}
+  },
+  ticker: ["Fresh hot plates daily", "Fish Fry every Friday", "Catering for any size crowd", "Text your order and skip the line"],
+  // Prices below are PLACEHOLDERS — TODO replace with Ken's real menu.
+  menu: {
+    "Plates": [
+      {name:"Fried Chicken Plate", price:15, desc:"3 pieces, crispy & juicy. Two sides and cornbread.", tag:"Best Seller", img:""},
+      {name:"Smothered Turkey Wings", price:17, desc:"Fall-off-the-bone wings in rich brown gravy.", tag:"Fan Favorite", img:""},
+      {name:"Fried Catfish Plate", price:16, desc:"Cornmeal-crusted fillets, two sides, hush puppies.", img:""},
+      {name:"Oxtails & Rice", price:22, desc:"Slow-braised oxtails over rice with gravy.", tag:"Weekends", img:""},
+      {name:"BBQ Rib Tips", price:16, desc:"Smoky, saucy tips with two sides.", img:""},
+      {name:"Meatloaf Plate", price:14, desc:"Homestyle meatloaf with tomato glaze.", img:""}
+    ],
+    "Sides": [
+      {name:"Baked Mac & Cheese", price:5, desc:"Three cheeses, baked till golden.", tag:"Must Try", img:""},
+      {name:"Collard Greens", price:4, desc:"Slow-cooked with smoked turkey.", img:""},
+      {name:"Candied Yams", price:4, desc:"Butter, brown sugar & cinnamon.", img:""},
+      {name:"Cabbage", price:4, desc:"Seasoned and tender.", img:""},
+      {name:"Potato Salad", price:4, desc:"Creamy, the way it should be.", img:""},
+      {name:"Green Beans", price:4, desc:"With potatoes and onion.", img:""},
+      {name:"Dressing", price:5, desc:"Cornbread dressing, Sundays only.", img:""},
+      {name:"Cornbread", price:2, desc:"Sweet, buttery square.", img:""}
+    ],
+    "Desserts": [
+      {name:"Peach Cobbler", price:6, desc:"Warm, juicy, buttery crust.", tag:"Sells Out", img:""},
+      {name:"Banana Pudding", price:5, desc:"Layered with vanilla wafers.", img:""},
+      {name:"Sweet Potato Pie", price:4, desc:"By the slice. Whole pies by order.", img:""},
+      {name:"Pound Cake", price:4, desc:"Dense, moist and buttery.", img:""}
+    ],
+    "Drinks": [
+      {name:"Sweet Tea", price:3, desc:"Brewed fresh daily.", img:""},
+      {name:"Lemonade", price:3, desc:"Fresh-squeezed.", img:""},
+      {name:"Half & Half", price:3, desc:"Sweet tea + lemonade.", img:""}
+    ]
+  },
+  builder: {
+    meats: [{n:"Fried Chicken",p:12},{n:"Turkey Wings",p:14},{n:"Catfish",p:13},{n:"Rib Tips",p:13},{n:"Pork Chop",p:12},{n:"Meatloaf",p:11}],
+    sides: ["Mac & Cheese","Collard Greens","Candied Yams","Cabbage","Potato Salad","Green Beans","Rice & Gravy"],
+    bread: [{n:"Cornbread",p:0},{n:"Roll",p:0},{n:"Hush Puppies",p:1}]
+  },
+  // Placeholder reviews — TODO swap for real quotes (with permission) from Facebook/Google.
+  reviews: [
+    {q:"The mac and cheese alone is worth the drive. Plates are huge and everything tastes homemade.", a:"Local regular"},
+    {q:"Ken catered our family reunion and people are still talking about the turkey wings.", a:"Catering customer"},
+    {q:"Best peach cobbler in town. I come every Friday for the fish too.", a:"Friday fish fry fan"}
+  ],
+  faq: [
+    {q:"Can I order ahead?", a:"Yes! Add items on this page and tap “Text Order to Ken”, or call us. We'll have it hot and ready."},
+    {q:"Do you deliver?", a:"We offer delivery for catering orders. For everyday plates, pickup is the fastest way to get your food hot."},
+    {q:"How much notice do you need for catering?", a:"At least 48 hours, more for large events. Use the catering form and we'll reach out with a quote."},
+    {q:"What forms of payment do you take?", a:"Cash, card and most mobile payment apps."}  // TODO confirm
+  ]
+};
+
+/* ============================ app ============================ */
+const $ = s => document.querySelector(s);
+const money = n => "$" + n.toFixed(2);
+const tel = SITE.phone.replace(/\D/g,"");
+const swatches = ["#b4441b","#8e3312","#c9862b","#3f6b3a","#6e3b1f","#a35a2a"];
+
+// text & links
+$("#heroLead").textContent = SITE.heroLead;
+$("#aboutTitle").textContent = SITE.aboutTitle;
+$("#aboutBody").innerHTML = SITE.aboutBody.map(p=>`<p>${p}</p>`).join("");
+$("#chefCap").textContent = SITE.chef;
+$("#footTag").textContent = SITE.heroLead;
+["#heroCall","#barCall","#footPhone","#phoneLink","#callOrder"].forEach(s=>$(s).href="tel:"+tel);
+$("#phoneLink").textContent = $("#footPhone").textContent = SITE.phone;
+$("#addr").textContent = $("#footAddr").textContent = SITE.address;
+const dir = "https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(SITE.address);
+$("#dirBtn").href = $("#barDir").href = dir;
+$("#fbBtn").href = SITE.facebook;
+$("#map").innerHTML = `<iframe title="Map" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(SITE.address)}&z=15&output=embed"></iframe>`;
+$("#yr").textContent = new Date().getFullYear();
+if (SITE.heroImg) $("#heroPhoto").style.backgroundImage = `url(${SITE.heroImg})`, $("#heroPhoto").innerHTML="";
+if (SITE.aboutImg) { $("#aboutPhoto").style.backgroundImage = `url(${SITE.aboutImg})`; $("#aboutPhoto .ph").remove(); }
+$("#socials").innerHTML = `<a href="${SITE.facebook}" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.2V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>` +
+  (SITE.instagram ? `<a href="${SITE.instagram}" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>` : "");
+
+// ticker (duplicated for seamless loop)
+const t = SITE.ticker.map(x=>`<span><b>★</b> ${x}</span>`).join("");
+$("#ticker").innerHTML = t + t;
+
+// hours + open status
+const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const fmt = hm => { let [h,m]=hm.split(":").map(Number); const ap=h>=12?"pm":"am"; h=h%12||12; return h+(m?":"+String(m).padStart(2,"0"):"")+ap; };
+const now = new Date(), today = now.getDay();
+$("#hoursTable").innerHTML = [1,2,3,4,5,6,0].map(d=>{
+  const h = SITE.hours[d];
+  return `<tr class="${d===today?"today":""}"><td>${days[d]}</td><td>${h?fmt(h[0])+" – "+fmt(h[1]):"Closed"}</td></tr>`;
+}).join("");
+(function status(){
+  const h = SITE.hours[today], pill = $("#statusPill");
+  const mins = now.getHours()*60+now.getMinutes();
+  const toM = s => { const [a,b]=s.split(":").map(Number); return a*60+b; };
+  if (h && mins>=toM(h[0]) && mins<toM(h[1])) { pill.textContent = "Open · til "+fmt(h[1]); pill.classList.add("open"); }
+  else if (h && mins<toM(h[0])) pill.textContent = "Opens "+fmt(h[0]);
+  else {
+    for (let i=1;i<=7;i++){ const d=(today+i)%7; if (SITE.hours[d]) { pill.textContent = "Closed · opens "+(i===1?"tomorrow":days[d].slice(0,3)); break; } }
+  }
+})();
+
+// special of the day
+const sp = SITE.specials[today] || SITE.specials.default;
+$("#specialDay").textContent = days[today]+"'s Special";
+$("#specialName").textContent = sp.name+" · "+money(sp.price);
+$("#specialDesc").textContent = sp.desc;
+$("#specialAdd").onclick = () => addToCart(sp.name, sp.price);
+
+// menu
+const cats = Object.keys(SITE.menu);
+$("#tabs").innerHTML = cats.map((c,i)=>`<button class="tab" role="tab" aria-selected="${i===0}" data-c="${c}">${c}</button>`).join("");
+function renderMenu(cat){
+  $("#menuGrid").innerHTML = SITE.menu[cat].map((d,i)=>{
+    const bg = d.img ? `background-image:url(${d.img})` : `background:linear-gradient(135deg,${swatches[i%6]},${swatches[(i+2)%6]})`;
+    return `<article class="dish reveal in">
+      <div class="dish-img" style="${bg}">${d.img?"":`<span class="ph">${d.name[0]}</span>`}${d.tag?`<span class="dish-tag">${d.tag}</span>`:""}</div>
+      <div class="dish-body"><div class="dish-top"><h3>${d.name}</h3><span class="price">${money(d.price)}</span></div>
+      <p>${d.desc}</p><button class="add" data-n="${d.name}" data-p="${d.price}">+ Add</button></div></article>`;
+  }).join("");
+}
+$("#tabs").onclick = e => { const b=e.target.closest(".tab"); if(!b) return;
+  document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected", x===b)); renderMenu(b.dataset.c); };
+$("#menuGrid").onclick = e => { const b=e.target.closest(".add"); if(b) addToCart(b.dataset.n, +b.dataset.p); };
+renderMenu(cats[0]);
+
+// plate builder
+const plate = {meat:null, sides:[], bread:SITE.builder.bread[0]};
+const chip = (txt,on,data) => `<button class="chip ${on?"on":""}" data-v="${data}">${txt}</button>`;
+function drawBuilder(){
+  $("#pMeat").innerHTML = SITE.builder.meats.map((m,i)=>chip(`${m.n} · ${money(m.p)}`, plate.meat===m, i)).join("");
+  $("#pSides").innerHTML = SITE.builder.sides.map((s,i)=>chip(s, plate.sides.includes(s), i)).join("");
+  $("#pBread").innerHTML = SITE.builder.bread.map((b,i)=>chip(b.n+(b.p?` +${money(b.p)}`:""), plate.bread===b, i)).join("");
+  const items = [];
+  if (plate.meat) items.push(plate.meat.n);
+  plate.sides.forEach(s=>items.push(s));
+  items.push(plate.bread.n);
+  $("#pSummary").innerHTML = plate.meat||plate.sides.length ? items.map(x=>`<li>${x}</li>`).join("") : `<li style="opacity:.6">Start picking…</li>`;
+  const total = (plate.meat?plate.meat.p:0) + plate.bread.p;
+  $("#pTotal").textContent = money(total);
+  const ready = plate.meat && plate.sides.length===2;
+  $("#pAdd").disabled = !ready; $("#pAdd").style.opacity = ready?1:.5;
+  $("#pAdd").textContent = ready ? "Add Plate to Order" : (plate.meat ? `Pick ${2-plate.sides.length} more side${plate.sides.length===1?"":"s"}` : "Choose a meat");
+}
+$("#pMeat").onclick = e => { const b=e.target.closest(".chip"); if(b){ plate.meat=SITE.builder.meats[b.dataset.v]; drawBuilder(); } };
+$("#pBread").onclick = e => { const b=e.target.closest(".chip"); if(b){ plate.bread=SITE.builder.bread[b.dataset.v]; drawBuilder(); } };
+$("#pSides").onclick = e => { const b=e.target.closest(".chip"); if(!b) return; const s=SITE.builder.sides[b.dataset.v];
+  if (plate.sides.includes(s)) plate.sides = plate.sides.filter(x=>x!==s);
+  else { if (plate.sides.length===2) plate.sides.shift(); plate.sides.push(s); }
+  drawBuilder(); };
+$("#pAdd").onclick = () => { const p=plate;
+  addToCart(`${p.meat.n} plate (${p.sides.join(", ")}, ${p.bread.n})`, p.meat.p+p.bread.p);
+  plate.meat=null; plate.sides=[]; plate.bread=SITE.builder.bread[0]; drawBuilder(); };
+drawBuilder();
+
+// cart (remembered per visitor)
+let cart = [];
+try { cart = JSON.parse(localStorage.getItem("kcs-cart")||"[]"); } catch(e){}
+const save = () => { try { localStorage.setItem("kcs-cart", JSON.stringify(cart)); } catch(e){} };
+function addToCart(name, price){
+  const f = cart.find(x=>x.name===name);
+  f ? f.qty++ : cart.push({name, price, qty:1});
+  save(); drawCart(); toast(`Added ${name.split(" (")[0]}`);
+  $("#cartBtn").animate([{transform:"scale(1)"},{transform:"scale(1.12)"},{transform:"scale(1)"}],{duration:300});
+}
+function drawCart(){
+  const n = cart.reduce((a,b)=>a+b.qty,0), tot = cart.reduce((a,b)=>a+b.qty*b.price,0);
+  $("#cartBtn").classList.toggle("show", n>0);
+  $("#cartCount").textContent = n; $("#cartTotal").textContent = $("#drawerTotal").textContent = money(tot);
+  $("#drawerItems").innerHTML = n ? cart.map((c,i)=>`<div class="row"><div><b>${c.name}</b><div class="note">${money(c.price)} each</div></div>
+    <div class="qty"><button data-i="${i}" data-d="-1" aria-label="Less">−</button><span>${c.qty}</span><button data-i="${i}" data-d="1" aria-label="More">+</button></div></div>`).join("")
+    : `<p class="note" style="padding:20px 0">Your order is empty. Go grab a plate!</p>`;
+  const lines = cart.map(c=>`${c.qty}x ${c.name}`).join("\n");
+  const body = `Hi Ken! Order for ${$("#oName").value||"(name)"}${$("#oTime").value?" · pickup "+$("#oTime").value:""}:\n${lines}\nTotal: ${money(tot)}`;
+  $("#textOrder").href = `sms:${SITE.sms}?&body=${encodeURIComponent(body)}`;
+}
+$("#drawerItems").onclick = e => { const b=e.target.closest("button[data-i]"); if(!b) return;
+  const c = cart[b.dataset.i]; c.qty += +b.dataset.d; if (c.qty<=0) cart.splice(b.dataset.i,1); save(); drawCart(); };
+["#oName","#oTime"].forEach(s=>$(s).addEventListener("input",drawCart));
+const openDrawer = o => { $("#drawer").classList.toggle("open",o); $("#drawerBg").classList.toggle("open",o); };
+$("#cartBtn").onclick = () => openDrawer(true);
+$("#closeDrawer").onclick = $("#drawerBg").onclick = () => openDrawer(false);
+drawCart();
+
+// reviews + faq
+$("#reviewGrid").innerHTML = SITE.reviews.map(r=>`<blockquote class="review reveal"><div class="stars">★★★★★</div><p>“${r.q}”</p><cite>— ${r.a}</cite></blockquote>`).join("");
+$("#faqList").innerHTML = SITE.faq.map(f=>`<details><summary>${f.q}</summary><p>${f.a}</p></details>`).join("");
+
+// catering form -> email
+$("#caterForm").onsubmit = e => { e.preventDefault();
+  const v = id => $(id).value;
+  const body = `Name: ${v("#cName")}\nPhone: ${v("#cPhone")}\nDate: ${v("#cDate")}\nGuests: ${v("#cGuests")}\nEvent: ${v("#cType")}\n\n${v("#cMsg")}`;
+  location.href = `mailto:${SITE.email}?subject=${encodeURIComponent("Catering request – "+v("#cDate"))}&body=${encodeURIComponent(body)}`;
+  toast("Opening your email app…"); };
+
+// sticky header shadow, mobile nav, active link, reveal
+const nav = $("#nav");
+addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY>10), {passive:true});
+$("#burger").onclick = () => { const o=$("#navLinks").classList.toggle("open"); $("#burger").setAttribute("aria-expanded",o); };
+$("#navLinks").onclick = e => { if(e.target.tagName==="A") $("#navLinks").classList.remove("open"); };
+const links = [...document.querySelectorAll(".nav-links a")];
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) links.forEach(a=>a.classList.toggle("active", a.getAttribute("href")==="#"+en.target.id));
+}), {rootMargin:"-45% 0px -50% 0px"});
+["menu","plate","about","catering","visit"].forEach(id=>io.observe(document.getElementById(id)));
+const rv = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add("in"); rv.unobserve(en.target);} }), {threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>rv.observe(el));
+
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),1800); }
+</script>
+</body>
+</html>
