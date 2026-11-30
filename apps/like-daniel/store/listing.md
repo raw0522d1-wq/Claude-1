@@ -1,0 +1,177 @@
+# Like Daniel · store listing kit
+
+Copy these into App Store Connect and Google Play Console. Screenshots are in `screenshots/`, the Play banner is `feature-graphic.png`.
+
+## App Store Connect
+
+### Name (30 max)
+
+Like Daniel
+
+_If Apple says the name is taken, use: Like Daniel: Pray & Fast_
+
+### Subtitle (30 max)
+
+Daily prayer and Daniel fast
+
+### Promotional text (170 max)
+
+Pray three times a day with Scripture from the Psalms, the Gospels and the Epistles, keep a 21-day Daniel fast, and write down what God reveals.
+
+### Description (4000 max)
+
+Daniel prayed three times a day with his window open toward Jerusalem, and he fasted three weeks until the answer came. Like Daniel helps you build the same rhythm.
+
+CHOOSE YOUR PATH
+• Pray like Daniel: three prayers a day, six hours apart
+• Fast like Daniel: a 21-day, 10-day, 7-day or 3-day fast
+• Pray and Fast like Daniel: both together
+
+THREE PRAYERS A DAY
+• Morning: Psalms and Proverbs
+• Midday: the Gospels
+• Evening: the letters of Paul and the other apostles
+• Every verse comes with a written prayer to pray
+
+TWENTY FOCUS AREAS
+Wisdom, discernment, discipline, faith, manhood, husband, anxiety, favor, blessing, focus, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
+
+FAST WITH PURPOSE
+• A day-by-day journey through the book of Daniel
+• Daniel Fast guidance from Daniel 1 and 10, or set aside something of your own
+• A wall of glazed bricks fills in as you keep each day
+
+REMINDERS SIX HOURS APART
+Choose when your day starts. Reminders come three times a day and skip any prayer you've already prayed.
+
+WHAT GOD IS REVEALING
+Write notes from each prayer and fast day. Search them and look back on what God has shown you.
+
+PRIVATE BY DESIGN
+No account. No ads. No tracking. Everything stays on your phone.
+
+Scripture quotations are from the World English Bible (public domain). Talk with your doctor before a food fast.
+
+### Keywords (100 max)
+
+prayer,fasting,daniel fast,bible,scripture,devotional,christian,psalms,journal,21 day,reminder
+
+_Comma-separated, no spaces._
+
+### Support URL
+
+https://raw0522d1-wq.github.io/Claude-1/like-daniel/support.html
+
+### Privacy Policy URL
+
+https://raw0522d1-wq.github.io/Claude-1/like-daniel/privacy.html
+
+### Category
+
+Lifestyle (primary), Reference (secondary)
+
+### Copyright
+
+2026 H&R Wright Solutions LLC
+
+_Use your own name instead if you enroll as an individual._
+
+### Age rating
+
+Answer None to every question → 4+
+
+### App Privacy
+
+Data Not Collected
+
+_App Store Connect → App Privacy → Get Started → No, we do not collect data._
+
+### Review notes (4000 max)
+
+No sign-in is required and all data stays on the device. The app schedules local reminder notifications three times a day, six hours apart, starting at the time the user chooses. Fasting is a spiritual practice here; the app shows a safety note advising users to talk with a doctor before a food fast. To see the full flow: choose Pray and Fast like Daniel, pick a few focus areas, choose a fast, then mark a prayer as prayed on the Today tab.
+
+## Google Play Console
+
+### App name (30 max)
+
+Like Daniel
+
+### Short description (80 max)
+
+Pray three times a day, fast like Daniel, and journal what God reveals.
+
+### Full description (4000 max)
+
+Daniel prayed three times a day with his window open toward Jerusalem, and he fasted three weeks until the answer came. Like Daniel helps you build the same rhythm.
+
+CHOOSE YOUR PATH
+• Pray like Daniel: three prayers a day, six hours apart
+• Fast like Daniel: a 21-day, 10-day, 7-day or 3-day fast
+• Pray and Fast like Daniel: both together
+
+THREE PRAYERS A DAY
+• Morning: Psalms and Proverbs
+• Midday: the Gospels
+• Evening: the letters of Paul and the other apostles
+• Every verse comes with a written prayer to pray
+
+TWENTY FOCUS AREAS
+Wisdom, discernment, discipline, faith, manhood, husband, anxiety, favor, blessing, focus, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
+
+FAST WITH PURPOSE
+• A day-by-day journey through the book of Daniel
+• Daniel Fast guidance from Daniel 1 and 10, or set aside something of your own
+• A wall of glazed bricks fills in as you keep each day
+
+REMINDERS SIX HOURS APART
+Choose when your day starts. Reminders come three times a day and skip any prayer you've already prayed.
+
+WHAT GOD IS REVEALING
+Write notes from each prayer and fast day. Search them and look back on what God has shown you.
+
+PRIVATE BY DESIGN
+No account. No ads. No tracking. Everything stays on your phone.
+
+Scripture quotations are from the World English Bible (public domain). Talk with your doctor before a food fast.
+
+### Category
+
+Lifestyle
+
+### Privacy policy URL
+
+https://raw0522d1-wq.github.io/Claude-1/like-daniel/privacy.html
+
+### Data safety
+
+No data collected · No data shared
+
+_Play Console → App content → Data safety._
+
+### Health apps
+
+The app has no health features
+
+_Play Console → App content → Health apps. Like Daniel counts spiritual fasting days; it doesn't collect or track health data._
+
+### Content rating
+
+Answer No to every question → Everyone
+
+_Choose the category 'All Other App Types', then answer No to each question._
+
+### Target audience
+
+18 and over
+
+_Keeps the app out of the Families program requirements._
+
+### Ads
+
+No, my app does not contain ads
+
+## Screenshots
+
+- **iPhone 6.9"** (1320×2868): `screenshots/iphone/`, upload all five in order.
+- **Android phone** (1080×1920): `screenshots/android/`, upload all five.
+- **Play feature graphic** (1024×500): `feature-graphic.png`.
