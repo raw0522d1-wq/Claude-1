@@ -33,8 +33,8 @@ THREE PRAYERS A DAY
 • Evening: the letters of Paul and the other apostles
 • Every verse comes with a written prayer to pray
 
-TWENTY FOCUS AREAS
-Wisdom, discernment, discipline, faith, manhood, husband, anxiety, favor, blessing, focus, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
+24 FOCUS AREAS
+Wisdom, discernment, discipline, faith, manhood, husband, godly wife, raising children, anxiety, mental health, favor, blessing, focus, excellence, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
 
 FAST WITH PURPOSE
 • A day-by-day journey through the book of Daniel
@@ -115,8 +115,8 @@ THREE PRAYERS A DAY
 • Evening: the letters of Paul and the other apostles
 • Every verse comes with a written prayer to pray
 
-TWENTY FOCUS AREAS
-Wisdom, discernment, discipline, faith, manhood, husband, anxiety, favor, blessing, focus, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
+24 FOCUS AREAS
+Wisdom, discernment, discipline, faith, manhood, husband, godly wife, raising children, anxiety, mental health, favor, blessing, focus, excellence, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
 
 FAST WITH PURPOSE
 • A day-by-day journey through the book of Daniel
