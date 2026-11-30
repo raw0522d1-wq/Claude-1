@@ -1,5 +1,5 @@
 /* The Gardener service worker: offline shell, background nudges, notification taps. */
-const VERSION = "gardener-v1";
+const VERSION = "gardener-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "badge-96.png"];
 
 self.addEventListener("install", e => {
@@ -13,14 +13,19 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
+  // Other apps live in subfolders of this site (like-daniel/); leave their pages and files alone.
+  const scope = new URL(self.registration.scope).pathname, path = new URL(req.url).pathname;
+  const ownPage = path === scope || path === scope + "index.html";
+  if (path.slice(scope.length).includes("/")) return;
   if (req.mode === "navigate") {
+    if (!ownPage) return;
     e.respondWith(fetch(req).then(res => {
       const copy = res.clone(); caches.open(VERSION).then(c => c.put("index.html", copy));
       return res;
-    }).catch(() => caches.match("index.html")));
+    }).catch(() => caches.open(VERSION).then(c => c.match("index.html"))));
     return;
   }
-  e.respondWith(caches.match(req).then(hit => hit || fetch(req)));
+  e.respondWith(caches.open(VERSION).then(c => c.match(req)).then(hit => hit || fetch(req)));
 });
 
 /* The page mirrors a small summary of today's tasks into Cache Storage ("./__state").
