@@ -33,6 +33,12 @@ THREE PRAYERS A DAY
 • Evening: the letters of Paul and the other apostles
 • Every verse comes with a written prayer to pray
 
+STREAKS AND ENCOURAGEMENT
+• Your streak grows with every day you pray all three times, with a seven-day view on the Today screen
+• Milestones at 3, 7, 14, 21, 30, 40, 70 and 100 days and one year, each with its own verse
+• A word of encouragement after every prayer and every day of your fast
+• Come-back reminders: if two days pass without a prayer, a verse calls you back, once a day for up to a month (you can turn these off)
+
 24 FOCUS AREAS
 Wisdom, discernment, discipline, faith, manhood, husband, godly wife, raising children, anxiety, mental health, favor, blessing, focus, excellence, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
 
@@ -115,6 +121,12 @@ THREE PRAYERS A DAY
 • Evening: the letters of Paul and the other apostles
 • Every verse comes with a written prayer to pray
 
+STREAKS AND ENCOURAGEMENT
+• Your streak grows with every day you pray all three times, with a seven-day view on the Today screen
+• Milestones at 3, 7, 14, 21, 30, 40, 70 and 100 days and one year, each with its own verse
+• A word of encouragement after every prayer and every day of your fast
+• Come-back reminders: if two days pass without a prayer, a verse calls you back, once a day for up to a month (you can turn these off)
+
 24 FOCUS AREAS
 Wisdom, discernment, discipline, faith, manhood, husband, godly wife, raising children, anxiety, mental health, favor, blessing, focus, excellence, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
 
@@ -172,6 +184,6 @@ No, my app does not contain ads
 
 ## Screenshots
 
-- **iPhone 6.9"** (1320×2868): `screenshots/iphone/`, upload all five in order.
-- **Android phone** (1080×1920): `screenshots/android/`, upload all five.
+- **iPhone 6.9"** (1320×2868): `screenshots/iphone/`, upload all six in order.
+- **Android phone** (1080×1920): `screenshots/android/`, upload all six.
 - **Play feature graphic** (1024×500): `feature-graphic.png`.
