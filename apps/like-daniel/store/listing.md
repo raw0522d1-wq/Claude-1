@@ -33,6 +33,9 @@ THREE PRAYERS A DAY
 • Evening: the letters of Paul and the other apostles
 • Every verse comes with a written prayer to pray
 
+PRAY IT THROUGH ACTS
+Every morning prayer walks you through ACTS: Adoration (looking up), Confession (looking in), Thanksgiving (looking back) and Supplication (looking out, for others first, then for yourself). Each step has a prompt and a verse for your focus that day.
+
 STREAKS AND ENCOURAGEMENT
 • Your streak grows with every day you pray all three times, with a seven-day view on the Today screen
 • Milestones at 3, 7, 14, 21, 30, 40, 70 and 100 days and one year, each with its own verse
@@ -120,6 +123,9 @@ THREE PRAYERS A DAY
 • Midday: the Gospels
 • Evening: the letters of Paul and the other apostles
 • Every verse comes with a written prayer to pray
+
+PRAY IT THROUGH ACTS
+Every morning prayer walks you through ACTS: Adoration (looking up), Confession (looking in), Thanksgiving (looking back) and Supplication (looking out, for others first, then for yourself). Each step has a prompt and a verse for your focus that day.
 
 STREAKS AND ENCOURAGEMENT
 • Your streak grows with every day you pray all three times, with a seven-day view on the Today screen
