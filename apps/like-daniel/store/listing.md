@@ -31,7 +31,8 @@ THREE PRAYERS A DAY
 • Morning: Psalms and Proverbs
 • Midday: the Gospels
 • Evening: the letters of Paul and the other apostles
-• Every verse comes with a written prayer to pray
+• Every verse comes with a full written prayer to pray, at least five sentences long
+• Write or type your own prayer, then say it out loud: "Death and life are in the power of the tongue" (Proverbs 18:21)
 
 PRAY IT THROUGH ACTS
 Every morning prayer walks you through ACTS: Adoration (looking up), Confession (looking in), Thanksgiving (looking back) and Supplication (looking out, for others first, then for yourself). Each step has a prompt and a verse for your focus that day.
@@ -122,7 +123,8 @@ THREE PRAYERS A DAY
 • Morning: Psalms and Proverbs
 • Midday: the Gospels
 • Evening: the letters of Paul and the other apostles
-• Every verse comes with a written prayer to pray
+• Every verse comes with a full written prayer to pray, at least five sentences long
+• Write or type your own prayer, then say it out loud: "Death and life are in the power of the tongue" (Proverbs 18:21)
 
 PRAY IT THROUGH ACTS
 Every morning prayer walks you through ACTS: Adoration (looking up), Confession (looking in), Thanksgiving (looking back) and Supplication (looking out, for others first, then for yourself). Each step has a prompt and a verse for your focus that day.
