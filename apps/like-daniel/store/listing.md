@@ -16,17 +16,16 @@ Daily prayer and Daniel fast
 
 ### Promotional text (170 max)
 
-Pray three times a day with Scripture from the Psalms, the Gospels and the Epistles, keep a Daniel fast, and journal what God reveals. Made for men, women and children.
+Pray three times a day with Scripture from the Psalms, the Gospels and the Epistles, keep a Daniel fast, and journal what God reveals. Made for men and women.
 
 ### Description (4000 max)
 
 Daniel prayed three times a day with his window open toward Jerusalem, and he fasted three weeks until the answer came. Like Daniel helps you build the same rhythm.
 
-MADE FOR MEN, WOMEN AND CHILDREN
+MADE FOR MEN AND WOMEN
 Choose who it's for when you sign up, and change it anytime in Settings. Each one has its own colors, art, focus areas and prayers.
 • Men: manhood, being a husband and praying for your wife
 • Women: womanhood, being a wife and praying for your husband
-• Children: 12 focus areas such as being brave, kindness, school and saying sorry, with short, simple prayers and a kids' ACTS guide. Prayer only, no fasting.
 
 CHOOSE YOUR PATH
 • Pray like Daniel: three prayers a day, six hours apart
@@ -49,7 +48,7 @@ STREAKS AND ENCOURAGEMENT
 • A word of encouragement after every prayer and every day of your fast
 • Come-back reminders: if two days pass without a prayer, a verse calls you back, once a day for up to a month (you can turn these off)
 
-24 FOCUS AREAS FOR ADULTS
+24 FOCUS AREAS
 Wisdom, discernment, discipline, faith, manhood or womanhood, being a husband or a wife, praying for your wife or husband, raising children, anxiety, mental health, favor, blessing, focus, excellence, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
 
 FAST WITH PURPOSE
@@ -104,7 +103,7 @@ _App Store Connect → App Privacy → Get Started → No, we do not collect dat
 
 ### Review notes (4000 max)
 
-No sign-in is required and all data stays on the device. The app schedules local reminder notifications three times a day, six hours apart, starting at the time the user chooses. Fasting is a spiritual practice here; the app shows a safety note advising users to talk with a doctor before a food fast. At sign-up the user chooses Men, Women or Children; each has its own colors, focus areas and prayers, and the Children theme is prayer only, with no fasting. To see the full flow: choose Men or Women, then Pray and Fast like Daniel, pick a few focus areas, choose a fast, then mark a prayer as prayed on the Today tab.
+No sign-in is required and all data stays on the device. The app schedules local reminder notifications three times a day, six hours apart, starting at the time the user chooses. Fasting is a spiritual practice here; the app shows a safety note advising users to talk with a doctor before a food fast. At sign-up the user chooses Men or Women; each has its own colors, focus areas and prayers. To see the full flow: choose Men or Women, then Pray and Fast like Daniel, pick a few focus areas, choose a fast, then mark a prayer as prayed on the Today tab.
 
 ## Google Play Console
 
@@ -120,11 +119,10 @@ Pray three times a day, fast like Daniel, and journal what God reveals.
 
 Daniel prayed three times a day with his window open toward Jerusalem, and he fasted three weeks until the answer came. Like Daniel helps you build the same rhythm.
 
-MADE FOR MEN, WOMEN AND CHILDREN
+MADE FOR MEN AND WOMEN
 Choose who it's for when you sign up, and change it anytime in Settings. Each one has its own colors, art, focus areas and prayers.
 • Men: manhood, being a husband and praying for your wife
 • Women: womanhood, being a wife and praying for your husband
-• Children: 12 focus areas such as being brave, kindness, school and saying sorry, with short, simple prayers and a kids' ACTS guide. Prayer only, no fasting.
 
 CHOOSE YOUR PATH
 • Pray like Daniel: three prayers a day, six hours apart
@@ -147,7 +145,7 @@ STREAKS AND ENCOURAGEMENT
 • A word of encouragement after every prayer and every day of your fast
 • Come-back reminders: if two days pass without a prayer, a verse calls you back, once a day for up to a month (you can turn these off)
 
-24 FOCUS AREAS FOR ADULTS
+24 FOCUS AREAS
 Wisdom, discernment, discipline, faith, manhood or womanhood, being a husband or a wife, praying for your wife or husband, raising children, anxiety, mental health, favor, blessing, focus, excellence, love, healing, closeness, protection, promises of God, loosing and binding, casting out demons, spiritual gifts, community, and praise and worship. Choose up to five, and your prayers rotate through them day by day.
 
 FAST WITH PURPOSE
@@ -194,9 +192,9 @@ _Choose the category 'All Other App Types', then answer No to each question._
 
 ### Target audience
 
-All ages: 6–8, 9–12, 13–15, 16–17 and 18 and over
+18 and over
 
-_The Children theme is made for kids, so include the under-13 groups. That puts the app under Google Play's Families policy. Like Daniel has no ads, no accounts and collects no data, which is what that policy asks for; Play Console will ask you to confirm it in App content._
+_Keeps the app out of the Families program requirements._
 
 ### Ads
 
@@ -204,6 +202,6 @@ No, my app does not contain ads
 
 ## Screenshots
 
-- **iPhone 6.9"** (1320×2868): `screenshots/iphone/`, upload all eight in order.
-- **Android phone** (1080×1920): `screenshots/android/`, upload all eight.
+- **iPhone 6.9"** (1320×2868): `screenshots/iphone/`, upload all seven in order.
+- **Android phone** (1080×1920): `screenshots/android/`, upload all seven.
 - **Play feature graphic** (1024×500): `feature-graphic.png`.

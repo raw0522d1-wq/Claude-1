@@ -1,5 +1,5 @@
 /* Like Daniel service worker: offline shell, background reminders, notification taps. */
-const VERSION = "likedaniel-v3";
+const VERSION = "likedaniel-v4";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "badge-96.png"];
 
 self.addEventListener("install", (e) => {
