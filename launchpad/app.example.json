@@ -8,6 +8,14 @@
   "accentColor": "#2A6743",
   "orientation": "portrait",
   "plugins": [],
-  "googlePlay": { "track": "internal" },
-  "appStore": { "iPad": false }
+  "googlePlay": {
+    "track": "internal"
+  },
+  "appStore": {
+    "iPad": false
+  },
+  "services": {
+    "supportEmail": "you@example.com",
+    "siteUrl": "https://example.com/myapp/"
+  }
 }

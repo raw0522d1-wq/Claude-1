@@ -36,6 +36,9 @@ Create a folder in `apps/` (lowercase, dashes: `apps/my-app/`) containing:
 | `plugins` | Native features the web app uses, e.g. `"@capacitor/local-notifications"`, `"@capacitor/app"`. |
 | `googlePlay.track` | `internal` (default), `alpha` (closed testing), `beta` (open testing) or `production`. |
 | `appStore.iPad` | `true` to make an iPad version too (the App Store then requires iPad screenshots). |
+| `services` | Optional accounts, purchases and ads. `firebase` (`apiKey`, `projectId`) is written into the app for it to read; `revenuecat` (`ios`, `android` public SDK keys, `entitlement`) adds in-app subscriptions; `admob` (`iosAppId`, `androidAppId`, `iosBanner`, `androidBanner`, `testing`) adds Google AdMob with Apple's tracking prompt. Leave `testing` on until the store release so only Google's test ads show. `supportEmail` and `siteUrl` are passed to the app too. |
+
+To check that a new service builds before you have real keys, run the workflow by hand (**Actions → Launchpad → Run workflow**) with **Build-only check** ticked: it adds Google's test ad IDs and placeholder purchase keys, builds both apps, and uploads nothing.
 
 ## One-time setup
 

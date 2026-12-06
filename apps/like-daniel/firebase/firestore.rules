@@ -1,0 +1,75 @@
+rules_version = '2';
+
+// Like Daniel · Prayer Partner
+// Paste this into Firebase console → Firestore Database → Rules, then Publish.
+// People sign in anonymously. Two people become partners when one creates an invite code
+// and the other redeems it. Each partner writes only their own status and their own notes.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function okName(n) { return n is string && n.size() >= 1 && n.size() <= 30; }
+
+    // A one-time code someone shares with the person they want to pray with.
+    match /invites/{code} {
+      allow get: if signedIn();
+      allow create: if signedIn()
+        && code.size() == 8
+        && request.resource.data.keys().hasOnly(['from', 'name', 'created', 'expires', 'usedBy'])
+        && request.resource.data.from == me()
+        && okName(request.resource.data.name)
+        && request.resource.data.usedBy == null
+        && request.resource.data.expires is timestamp
+        && request.resource.data.expires < request.time + duration.value(15, 'd');
+      // the person joining marks the code as used, once, before it expires
+      allow update: if signedIn()
+        && resource.data.usedBy == null
+        && resource.data.from != me()
+        && request.time < resource.data.expires
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['usedBy'])
+        && request.resource.data.usedBy == me();
+      allow delete: if signedIn() && resource.data.from == me();
+    }
+
+    // Two partners. The id is the invite code that joined them.
+    match /pairs/{pairId} {
+      function pairMembers() { return get(/databases/$(database)/documents/pairs/$(pairId)).data.members; }
+      function invite() { return getAfter(/databases/$(database)/documents/invites/$(pairId)).data; }
+
+      allow get, list: if signedIn() && me() in resource.data.members;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['members', 'names', 'created'])
+        && request.resource.data.members.size() == 2
+        && request.resource.data.members[1] == me()
+        && invite().usedBy == me()
+        && invite().from == request.resource.data.members[0]
+        && request.resource.data.names.keys().hasOnly(request.resource.data.members)
+        && okName(request.resource.data.names[request.resource.data.members[0]])
+        && okName(request.resource.data.names[me()]);
+      allow delete: if signedIn() && me() in resource.data.members;
+
+      // what each partner shares: today's prayers, streak and fast day
+      match /status/{uid} {
+        allow read: if signedIn() && me() in pairMembers();
+        allow create, update: if signedIn() && uid == me() && me() in pairMembers()
+          && request.resource.data.keys().hasOnly(['day', 'prayed', 'streak', 'fast', 'updated'])
+          && request.resource.data.day is string && request.resource.data.day.size() == 10
+          && request.resource.data.prayed is list && request.resource.data.prayed.size() <= 3
+          && request.resource.data.streak is int;
+        allow delete: if signedIn() && (uid == me() || me() in pairMembers());
+      }
+
+      // words of encouragement, "I prayed for you", and fast invitations
+      match /notes/{noteId} {
+        allow read: if signedIn() && me() in pairMembers();
+        allow create: if signedIn() && me() in pairMembers()
+          && request.resource.data.keys().hasOnly(['from', 'kind', 'text', 'ref', 'at', 'fast'])
+          && request.resource.data.from == me()
+          && request.resource.data.kind in ['word', 'prayed', 'fast-invite', 'fast-yes']
+          && request.resource.data.text is string && request.resource.data.text.size() <= 280
+          && request.resource.data.at is timestamp;
+        allow delete: if signedIn() && me() in pairMembers();
+      }
+    }
+  }
+}

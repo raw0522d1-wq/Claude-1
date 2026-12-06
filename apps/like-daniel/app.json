@@ -7,7 +7,19 @@
   "backgroundColorDark": "#090F24",
   "accentColor": "#1D3A8F",
   "orientation": "portrait",
-  "plugins": ["@capacitor/local-notifications", "@capacitor/app"],
-  "googlePlay": { "track": "internal" },
-  "appStore": { "iPad": false }
+  "plugins": [
+    "@capacitor/local-notifications",
+    "@capacitor/app",
+    "@capacitor/share"
+  ],
+  "googlePlay": {
+    "track": "internal"
+  },
+  "appStore": {
+    "iPad": false
+  },
+  "services": {
+    "supportEmail": "hrwrightsolutions@gmail.com",
+    "siteUrl": "https://raw0522d1-wq.github.io/Claude-1/like-daniel/"
+  }
 }

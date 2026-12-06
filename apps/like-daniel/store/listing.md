@@ -60,10 +60,22 @@ REMINDERS SIX HOURS APART
 Choose when your day starts. Reminders come three times a day and skip any prayer you've already prayed.
 
 WHAT GOD IS REVEALING
-Write notes from each prayer and fast day. Search them and look back on what God has shown you.
+Write notes from each prayer and fast day. Search them and look back on what God has shown you. Your journal stays on your phone.
 
-PRIVATE BY DESIGN
-No account. No ads. No tracking. Everything stays on your phone.
+PRAYER PARTNER (OPTIONAL SUBSCRIPTION)
+Daniel asked his friends to seek God with him (Daniel 2:17–18). Prayer Partner lets you do the same:
+• Invite up to three partners with a code. They join free.
+• See which prayers your partner kept today, their streak and their fast day
+• Send a word of encouragement, pick a verse, or tap "I prayed for you"
+• Fast together: invite a partner to join your fast and see each other's day
+• Barnabas, your digital partner, sends a word from Scripture each morning, after you pray, on fast days and when you miss a day
+• No ads
+
+Prayer Partner is $4.99 a month in the US. Payment is charged to your Apple ID or Google Play account and renews automatically each month unless canceled at least 24 hours before the end of the period. Manage or cancel anytime in your account's subscription settings.
+The free version of Like Daniel shows ads.
+
+Terms of Use: https://raw0522d1-wq.github.io/Claude-1/like-daniel/terms.html
+Privacy Policy: https://raw0522d1-wq.github.io/Claude-1/like-daniel/privacy.html
 
 Scripture quotations are from the World English Bible (public domain). Talk with your doctor before a food fast.
 
@@ -91,19 +103,27 @@ Lifestyle (primary), Reference (secondary)
 
 _Use your own name instead if you enroll as an individual._
 
+### In-App Purchase
+
+Auto-renewable subscription · Group: Prayer Partner · Reference name: Prayer Partner Monthly · Product ID: likedaniel_partner_monthly · Duration: 1 month · Price: $4.99 · Display name: Prayer Partner · Description: Pray with partners, Barnabas, no ads
+
+_App Store Connect → your app → Monetization → Subscriptions. Add a screenshot of the Partner tab paywall for review, and attach the subscription to the app version before submitting._
+
 ### Age rating
 
-Answer None to every question → 4+
+Advertising: Yes · Messaging and Chat: Yes (private, invite-only prayer partners) · everything else: None
+
+_Apple sets the age rating from these answers._
 
 ### App Privacy
 
-Data Not Collected
+Data collected (not linked to tracking unless noted): Name (App Functionality) · Other User Content: partner messages (App Functionality) · User ID (App Functionality) · Purchase History (App Functionality) · from Google AdMob: Device ID (Third-Party Advertising; used for tracking only if the user allows tracking) · Coarse Location (Third-Party Advertising) · Product Interaction and Advertising Data (Third-Party Advertising, Analytics) · Crash and Performance Data (Analytics)
 
-_App Store Connect → App Privacy → Get Started → No, we do not collect data._
+_Name, messages, user ID and purchases are linked to the user's anonymous account. Check Google's AdMob App Store data disclosure page when you fill this in, since it lists exactly what the ads SDK collects._
 
 ### Review notes (4000 max)
 
-No sign-in is required and all data stays on the device. The app schedules local reminder notifications three times a day, six hours apart, starting at the time the user chooses. Fasting is a spiritual practice here; the app shows a safety note advising users to talk with a doctor before a food fast. At sign-up the user chooses Men or Women; each has its own colors, focus areas and prayers. To see the full flow: choose Men or Women, then Pray and Fast like Daniel, pick a few focus areas, choose a fast, then mark a prayer as prayed on the Today tab.
+No sign-in is required. Prayers, fasts and the journal stay on the device. Prayer Partner is an optional auto-renewable subscription ($4.99/month) on the Partner tab; subscribing removes ads. A subscriber creates an invite code (Partner → Create an invite code) and a second device enters it under 'Have a code from someone?'; the person who joins does not need to subscribe. Partners can remove each other (••• → Remove) and report messages (••• → Report a message). Barnabas is a built-in digital partner whose messages are pre-written Scripture encouragement, not a person or AI chat. The app schedules local reminder notifications three times a day, six hours apart, starting at the time the user chooses. Fasting is a spiritual practice here; the app shows a safety note advising users to talk with a doctor before a food fast. At sign-up the user chooses Men or Women; each has its own colors, focus areas and prayers. To see the full flow: choose Men or Women, then Pray and Fast like Daniel, pick a few focus areas, choose a fast, then mark a prayer as prayed on the Today tab.
 
 ## Google Play Console
 
@@ -157,10 +177,22 @@ REMINDERS SIX HOURS APART
 Choose when your day starts. Reminders come three times a day and skip any prayer you've already prayed.
 
 WHAT GOD IS REVEALING
-Write notes from each prayer and fast day. Search them and look back on what God has shown you.
+Write notes from each prayer and fast day. Search them and look back on what God has shown you. Your journal stays on your phone.
 
-PRIVATE BY DESIGN
-No account. No ads. No tracking. Everything stays on your phone.
+PRAYER PARTNER (OPTIONAL SUBSCRIPTION)
+Daniel asked his friends to seek God with him (Daniel 2:17–18). Prayer Partner lets you do the same:
+• Invite up to three partners with a code. They join free.
+• See which prayers your partner kept today, their streak and their fast day
+• Send a word of encouragement, pick a verse, or tap "I prayed for you"
+• Fast together: invite a partner to join your fast and see each other's day
+• Barnabas, your digital partner, sends a word from Scripture each morning, after you pray, on fast days and when you miss a day
+• No ads
+
+Prayer Partner is $4.99 a month in the US. Payment is charged to your Apple ID or Google Play account and renews automatically each month unless canceled at least 24 hours before the end of the period. Manage or cancel anytime in your account's subscription settings.
+The free version of Like Daniel shows ads.
+
+Terms of Use: https://raw0522d1-wq.github.io/Claude-1/like-daniel/terms.html
+Privacy Policy: https://raw0522d1-wq.github.io/Claude-1/like-daniel/privacy.html
 
 Scripture quotations are from the World English Bible (public domain). Talk with your doctor before a food fast.
 
@@ -174,9 +206,21 @@ https://raw0522d1-wq.github.io/Claude-1/like-daniel/privacy.html
 
 ### Data safety
 
-No data collected · No data shared
+Collected: Name, Other user-generated content (partner messages), User IDs, Purchase history (all for App functionality, encrypted in transit, users can request deletion in the app) · Collected and shared by Google AdMob: Device or other IDs, Approximate location, App interactions, Crash logs, Diagnostics (Advertising or marketing, Analytics, Fraud prevention)
 
-_Play Console → App content → Data safety._
+_Play Console → App content → Data safety. Check Google's AdMob 'Google Play data disclosure' page as you fill it in. Data deletion: users delete it in the app (Settings → Delete my partner account) or by emailing hrwrightsolutions@gmail.com._
+
+### Advertising ID
+
+Yes · Advertising or marketing
+
+_Play Console → App content → Advertising ID._
+
+### Subscription
+
+Product ID: likedaniel_partner_monthly · Name: Prayer Partner · Base plan ID: monthly · Auto-renewing, 1 month · $4.99
+
+_Play Console → Monetize with Play → Products → Subscriptions. Create it after the first build with the billing library is uploaded._
 
 ### Health apps
 
@@ -186,9 +230,9 @@ _Play Console → App content → Health apps. Like Daniel counts spiritual fast
 
 ### Content rating
 
-Answer No to every question → Everyone
+Category 'All Other App Types'. Users can interact or exchange content: Yes (private messages between invited partners). Everything else: No.
 
-_Choose the category 'All Other App Types', then answer No to each question._
+_The rating comes from your answers._
 
 ### Target audience
 
@@ -198,10 +242,10 @@ _Keeps the app out of the Families program requirements._
 
 ### Ads
 
-No, my app does not contain ads
+Yes, my app contains ads
 
 ## Screenshots
 
-- **iPhone 6.9"** (1320×2868): `screenshots/iphone/`, upload all seven in order.
-- **Android phone** (1080×1920): `screenshots/android/`, upload all seven.
+- **iPhone 6.9"** (1320×2868): `screenshots/iphone/`, upload all eight in order.
+- **Android phone** (1080×1920): `screenshots/android/`, upload all eight.
 - **Play feature graphic** (1024×500): `feature-graphic.png`.

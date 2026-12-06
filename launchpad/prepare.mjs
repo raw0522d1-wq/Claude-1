@@ -7,6 +7,12 @@
  * Reads apps/<name>/app.json, finds the web files (www/, the folder itself, or a .zip),
  * creates a Capacitor 8 project, adds the platform, generates icons and splash screens,
  * and applies version, signing and store settings. Prints a JSON summary on the last line.
+ *
+ * Optional "services" in app.json switch on accounts, purchases and ads:
+ *   firebase   { apiKey, projectId }                       → written to www/launchpad-config.js for the app to read
+ *   revenuecat { ios, android, entitlement }                → adds @revenuecat/purchases-capacitor (public SDK keys)
+ *   admob      { iosAppId, androidAppId, iosBanner, androidBanner, testing } → adds @capacitor-community/admob,
+ *              the AdMob app IDs, Apple's tracking prompt text and SKAdNetwork ID
  */
 import { execFileSync } from "node:child_process";
 import { createRequire } from "node:module";
@@ -42,7 +48,13 @@ const homeName = (cfg.homeScreenName || name).trim();
 const bg = cfg.backgroundColor || "#FFFFFF";
 const bgDark = cfg.backgroundColorDark || bg;
 const accent = cfg.accentColor || "#2A6743";
-const plugins = Array.isArray(cfg.plugins) ? cfg.plugins : [];
+const services = cfg.services && typeof cfg.services === "object" ? cfg.services : {};
+const admob = services.admob && services.admob.iosAppId && services.admob.androidAppId ? services.admob : null;
+const revenuecat = services.revenuecat && (services.revenuecat.ios || services.revenuecat.android) ? services.revenuecat : null;
+if (services.admob && !admob) problems.push('"services.admob" needs both "iosAppId" and "androidAppId" (AdMob app IDs look like ca-app-pub-1234567890123456~1234567890).');
+for (const k of ["iosAppId", "androidAppId"]) if (admob && !/^ca-app-pub-\d{16}~\d{10}$/.test(admob[k])) problems.push(`"services.admob.${k}" should look like ca-app-pub-1234567890123456~1234567890 (the app ID, with ~, not an ad unit ID with /).`);
+if (problems.length) fail(`app.json needs fixing:\n  - ${problems.join("\n  - ")}`);
+const plugins = [...(Array.isArray(cfg.plugins) ? cfg.plugins : []), ...(revenuecat ? ["@revenuecat/purchases-capacitor@^15.1.0"] : []), ...(admob ? ["@capacitor-community/admob@^8.5.1"] : [])];
 const usesNotifications = plugins.some((p) => p.startsWith("@capacitor/local-notifications"));
 const portrait = (cfg.orientation || "any") === "portrait";
 const iPad = !!(cfg.appStore && cfg.appStore.iPad);
@@ -81,6 +93,15 @@ const www = path.join(outDir, "www");
 fs.cpSync(webRoot, www, { recursive: true, filter: (src) => !/(^|\/)(\.DS_Store|__MACOSX|\.git)(\/|$)/.test(src) });
 fs.rmSync(path.join(outDir, "_unzipped"), { recursive: true, force: true });
 log(`Web files: ${path.relative(process.cwd(), webRoot)} (${fs.readdirSync(www).length} items)`);
+if (Object.keys(services).length) {
+  const pub = {};
+  if (services.firebase && services.firebase.apiKey && services.firebase.projectId) pub.firebase = { apiKey: services.firebase.apiKey, projectId: services.firebase.projectId };
+  if (revenuecat) pub.revenuecat = { ios: revenuecat.ios || null, android: revenuecat.android || null, entitlement: revenuecat.entitlement || "partner" };
+  if (admob) pub.admob = { iosBanner: admob.iosBanner || null, androidBanner: admob.androidBanner || null, testing: admob.testing !== false };
+  for (const k of ["supportEmail", "siteUrl"]) if (typeof services[k] === "string") pub[k] = services[k];
+  fs.writeFileSync(path.join(www, "launchpad-config.js"), `window.LAUNCHPAD_CONFIG = ${JSON.stringify(pub)};\n`);
+  log(`Services: ${Object.keys(pub).join(", ") || "none"}${admob ? (pub.admob.testing ? " (Google test ads)" : " (live ads)") : ""}`);
+}
 
 /* ---------- 3. Capacitor project */
 const capVersion = "^8.5.0";
@@ -149,6 +170,7 @@ if (platform === "android") {
     if (!m.includes("xmlns:tools")) m = m.replace("<manifest ", '<manifest xmlns:tools="http://schemas.android.com/tools" ');
     if (usesNotifications && !exactAlarms) m = m.replace("</manifest>", '    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" tools:node="remove" />\n</manifest>');
     if (portrait) m = m.replace('android:name=".MainActivity"', 'android:name=".MainActivity"\n            android:screenOrientation="portrait"');
+    if (admob) m = m.replace(/(<application[^>]*>)/, `$1\n        <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="${admob.androidAppId}" />`);
     return m;
   });
   fs.mkdirSync(path.join(outDir, "android/app/src/main/res/values-night"), { recursive: true });
@@ -169,6 +191,10 @@ if (platform === "ios") {
     p = p.replace(/(<key>CFBundleDisplayName<\/key>\s*<string>)[^<]*(<\/string>)/, `$1${homeName.replace(/&/g, "&amp;").replace(/</g, "&lt;")}$2`);
     if (!p.includes("ITSAppUsesNonExemptEncryption")) p = p.replace(/<dict>/, "<dict>\n\t<key>ITSAppUsesNonExemptEncryption</key>\n\t<false/>");
     if (portrait) p = p.replace(/(<key>UISupportedInterfaceOrientations<\/key>\s*<array>)[\s\S]*?(<\/array>)/, "$1\n\t\t<string>UIInterfaceOrientationPortrait</string>\n\t$2");
+    if (admob) {
+      const why = (admob.trackingText || "Your choice lets ads in the free version be more relevant to you. Subscribers see no ads.").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+      p = p.replace(/<dict>/, `<dict>\n\t<key>GADApplicationIdentifier</key>\n\t<string>${admob.iosAppId}</string>\n\t<key>NSUserTrackingUsageDescription</key>\n\t<string>${why}</string>\n\t<key>SKAdNetworkItems</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>SKAdNetworkIdentifier</key>\n\t\t\t<string>cstr6suwn9.skadnetwork</string>\n\t\t</dict>\n\t</array>`);
+    }
     return p;
   });
 }
