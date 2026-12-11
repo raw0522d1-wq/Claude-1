@@ -6,9 +6,9 @@ Copy these into App Store Connect and Google Play Console. Screenshots are in `s
 
 ### Name (30 max)
 
-The Gardener
+The Gardener: For Husbands
 
-_If Apple says the name is taken, use: The Gardener: Husband Daily_
+_"The Gardener" is taken on the App Store, so the app was created as "The Gardener: For Husbands". The home-screen name is still Gardener._
 
 ### Subtitle (30 max)
 
