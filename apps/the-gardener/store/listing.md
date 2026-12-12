@@ -6,13 +6,13 @@ Copy these into App Store Connect and Google Play Console. Screenshots are in `s
 
 ### Name (30 max)
 
-The Gardener: For Husbands
+The Gardener: Husbands & Dads
 
-_"The Gardener" is taken on the App Store, so the app was created as "The Gardener: For Husbands". The home-screen name is still Gardener._
+_"The Gardener" is taken on the App Store. The subtitle carries the rest: for men, husbands and fathers. The home-screen name is still Gardener._
 
 ### Subtitle (30 max)
 
-Daily prayer for husbands
+For men, husbands and fathers
 
 ### Promotional text (170 max)
 
