@@ -71,5 +71,5 @@ Builds work with no secrets at all (you get a test `.apk`); each secret unlocks 
 ## How it works
 
 `launchpad/prepare.mjs` wraps the web files in a Capacitor 8 project and generates the icons and splash screens.
-`.github/workflows/launchpad.yml` builds Android on Linux and iPhone on macOS (Xcode 26).
+`.github/workflows/launchpad.yml` builds Android on Linux and iPhone on macOS with Xcode 27 (GitHub's `xcode-27` runner), which Apple requires for uploads from April 2027.
 The iPhone build is signed by Apple's cloud signing during upload, so no certificates are stored in this repo.

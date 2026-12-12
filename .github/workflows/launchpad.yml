@@ -179,7 +179,9 @@ jobs:
     name: App Store · ${{ matrix.app }}
     needs: plan
     if: needs.plan.outputs.apps != '[]' && needs.plan.outputs.ios == 'true'
-    runs-on: macos-26
+    # Apple requires the iOS 27 SDK (Xcode 27) for uploads from April 2027. GitHub's macos-26 image stays on
+    # Xcode 26; Xcode 27 lives on its own image, selected with the xcode-27 label.
+    runs-on: xcode-27
     timeout-minutes: 60
     strategy:
       fail-fast: false
@@ -195,7 +197,14 @@ jobs:
           node-version: 22
 
       - name: Xcode version
-        run: xcodebuild -version
+        run: |
+          xcodebuild -version
+          xcodebuild -showsdks | grep -i "iphoneos" || true
+          major=$(xcodebuild -version | head -1 | sed -E 's/^Xcode ([0-9]+).*/\1/')
+          if [ "$major" -lt 27 ]; then
+            echo "::error::This runner has Xcode $major. Apple requires Xcode 27 (iOS 27 SDK) or later for App Store uploads, so the build stops here."
+            exit 1
+          fi
 
       - name: Add test services (build-only check)
         if: github.event.inputs.check_services == 'true'
