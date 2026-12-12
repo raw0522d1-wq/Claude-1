@@ -359,6 +359,9 @@ a.link-btn{text-decoration:none}
 .toast{position:fixed; z-index:95; left:50%; bottom:calc(96px + max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px))); transform:translate(-50%, 20px); max-width:min(92vw, 440px); padding:12px 18px; border-radius:16px; background:var(--ink); color:var(--bg); font-weight:650; font-size:15px; box-shadow:var(--shadow); opacity:0; pointer-events:none; transition:opacity .25s, transform .35s var(--ease-spring); text-align:center}
 .toast.show{opacity:1; transform:translate(-50%, 0)}
 
+/* ---------- ads: the native banner sits just above the tab bar */
+html.ad-on .app{padding-bottom:calc(104px + var(--ad-h, 56px) + max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px)))}
+html.ad-on .toast{bottom:calc(96px + var(--ad-h, 56px) + max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px)))}
 @media (min-width:700px){ .app{padding-top:14px} }
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; transition-delay:0s !important}
@@ -395,6 +398,7 @@ a.link-btn{text-decoration:none}
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" hidden></div>
 <button class="banner" id="banner" data-act="banner" hidden></button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="launchpad-config.js"></script>
 
 <script>
 (() => {
@@ -803,6 +807,7 @@ function renderSettings(resetConfirm) {
     </section>
     ${!IS_NATIVE && !IS_STANDALONE && !IN_FRAME ? `<section class="set-group"><h3>Put it on your phone</h3>
       <ol class="steps"><li><b>iPhone:</b> open The Gardener in Safari, tap Share, then <b>Add to Home Screen</b>.</li><li><b>Android:</b> open it in Chrome, tap the ⋮ menu, then <b>Install app</b>.</li><li>Open it from your home screen and turn on reminders here.</li></ol></section>` : ""}
+    ${AdM ? `<section class="set-group"><h3>Ads</h3><p class="muted" style="font-size:14px">A small banner keeps The Gardener free. It never covers your morning prayer.</p>${adPrivacy ? `<div class="btn-row"><button class="btn sm ghost" data-act="ad-privacy">Ad privacy choices</button></div>` : ""}</section>` : ""}
     <section class="set-group"><h3>Journal</h3>
       <div class="btn-row"><button class="btn sm ghost" data-act="copy-journal">${I.copy}Copy all notes</button></div></section>
     <section class="set-group"><h3>Start over</h3>
@@ -828,6 +833,45 @@ const IS_NATIVE = !!(CAP && CAP.isNativePlatform && CAP.isNativePlatform());
 let LN = null;
 if (IS_NATIVE) { try { LN = (CAP.registerPlugin && CAP.registerPlugin("LocalNotifications")) || (CAP.Plugins && CAP.Plugins.LocalNotifications); } catch (e) { LN = CAP.Plugins && CAP.Plugins.LocalNotifications; } }
 let nativePerm = "prompt";
+
+/* ---------------- ADS (AdMob banner above the tab bar, in the phone app only.
+   It hides while a sheet, the morning prayer or setup is open. Keys come from launchpad-config.js.) */
+const CFG = window.LAUNCHPAD_CONFIG && typeof window.LAUNCHPAD_CONFIG === "object" ? window.LAUNCHPAD_CONFIG : {};
+const PLATFORM = IS_NATIVE && CAP.getPlatform ? CAP.getPlatform() : "web";
+const ADS = IS_NATIVE && CFG.admob ? CFG.admob : null;
+const AD_UNIT = !ADS ? null : ADS.testing ? (PLATFORM === "ios" ? "ca-app-pub-3940256099942544/2934735716" : "ca-app-pub-3940256099942544/6300978111") : ADS[PLATFORM + "Banner"] || null;
+let AdM = null;
+if (AD_UNIT) { try { AdM = (CAP.registerPlugin && CAP.registerPlugin("AdMob")) || (CAP.Plugins && CAP.Plugins.AdMob) || null; } catch (e) { AdM = (CAP.Plugins && CAP.Plugins.AdMob) || null; } }
+let adState = "off", adPrivacy = false, adsGo = false;
+const adsWanted = () => !!AdM && P().onboarded;
+function adMargin() { const t = $(".tabbar-inner"); return t ? Math.round(t.getBoundingClientRect().height + 1) : 64; }
+async function adsStart() {
+  adState = "starting";
+  try {
+    let ci = await AdM.requestConsentInfo();
+    if (ci && ci.isConsentFormAvailable && ci.status === "REQUIRED") ci = await AdM.showConsentForm();
+    adPrivacy = !!(ci && ci.privacyOptionsRequirementStatus === "REQUIRED");
+    if (!ci || !ci.canRequestAds) { adState = "off-consent"; return; }
+    if (PLATFORM === "ios") { try { const t = await AdM.trackingAuthorizationStatus(); if (t && t.status === "notDetermined") await AdM.requestTrackingAuthorization(); } catch (e) {} }
+    await AdM.initialize({ maxAdContentRating: "ParentalGuidance" });
+    try { AdM.addListener("bannerAdSizeChanged", (z) => { document.documentElement.style.setProperty("--ad-h", `${Math.round((z && z.height) || 0)}px`); }); } catch (e) {}
+    adState = "ready";
+  } catch (e) { adState = "off-error"; return; }
+  adsSync();
+}
+function adsSync() {
+  if (!AdM) return;
+  const root = document.documentElement;
+  const clear = $("#sheet").hidden && $("#onboard").hidden && $("#prayer").hidden;
+  if (!adsWanted()) { if (adState === "shown" || adState === "hidden") { AdM.removeBanner().catch(() => {}); adState = "ready"; } root.classList.remove("ad-on"); return; }
+  if (adState === "off") { if (clear && adsGo) adsStart(); return; }
+  if (adState !== "ready" && adState !== "shown" && adState !== "hidden") return;
+  if (clear) {
+    if (adState === "ready") { adState = "shown"; AdM.showBanner({ adId: AD_UNIT, adSize: "ADAPTIVE_BANNER", position: "BOTTOM_CENTER", margin: adMargin() }).catch(() => { adState = "ready"; root.classList.remove("ad-on"); }); }
+    else if (adState === "hidden") { adState = "shown"; AdM.resumeBanner().catch(() => {}); }
+    root.classList.add("ad-on");
+  } else if (adState === "shown") { adState = "hidden"; AdM.hideBanner().catch(() => {}); }
+}
 
 function slotsFor(day) {
   const out = [];
@@ -1101,6 +1145,7 @@ document.addEventListener("click", async e => {
       break;
     }
     case "copy-journal": copyJournal(); break;
+    case "ad-privacy": if (AdM) AdM.showPrivacyOptionsForm().catch(() => {}); break;
     case "reset": renderSettings(true); break;
     case "reset-no": renderSettings(false); break;
     case "reset-yes": S = fresh(); memory = null; try { localStorage.removeItem(KEY); } catch (err) {} closeSheet(); lastStage = null; view = "today"; obStep = 0; save(); renderOnboard(); break;
@@ -1134,8 +1179,9 @@ setInterval(() => { if (view === "today" && document.visibilityState === "visibl
   render();
   if (!P().onboarded) renderOnboard(); else maybePrayer();
   scheduleWeb(); scheduleNative(); mirrorForWorker(); registerPeriodic();
+  if (AdM) { const mo = new MutationObserver(() => adsSync()); ["#sheet", "#onboard", "#prayer"].forEach(q => mo.observe($(q), { attributes: true, attributeFilter: ["hidden"] })); adsGo = true; adsSync(); }
 })();
-window.__gardener = { get state() { return S; }, render, fireNudge: () => { const s = nextSlot() || now(); fireNudge(s); } };
+window.__gardener = { get state() { return S; }, render, get ads() { return { state: adState, unit: AD_UNIT, privacy: adPrivacy }; }, fireNudge: () => { const s = nextSlot() || now(); fireNudge(s); } };
 })();
 </script>
 

@@ -43,7 +43,9 @@ JOURNAL
 • Tag notes for your wife, kids, prayer, gratitude, or growth
 
 PRIVATE BY DESIGN
-No account. No ads. No tracking. Everything stays on your phone.
+No account. Your family's names, your tasks and your journal stay on your phone.
+
+The Gardener is free, supported by a small banner ad that never covers your morning prayer.
 
 Scripture quotations are from the World English Bible (public domain).
 
@@ -73,17 +75,19 @@ _Use your own name instead if you enroll as an individual._
 
 ### Age rating
 
-Answer None to every question → 4+
+Advertising: Yes · everything else: None
+
+_Apple sets the age rating from these answers._
 
 ### App Privacy
 
-Data Not Collected
+Data collected, all by Google AdMob for the banner ad: Device ID (Third-Party Advertising; used for tracking only if the user allows tracking) · Coarse Location (Third-Party Advertising) · Product Interaction and Advertising Data (Third-Party Advertising, Analytics) · Crash and Performance Data (Analytics). None of it is linked to the user's identity.
 
-_App Store Connect → App Privacy → Get Started → No, we do not collect data._
+_The app itself still collects nothing: names, tasks and the journal stay on the phone. Check Google's AdMob App Store data disclosure page when you fill this in, since it lists exactly what the ads SDK collects._
 
 ### Review notes (4000 max)
 
-No sign-in is required and all data stays on the device. The app schedules local reminder notifications every two hours between the user's chosen hours until the day's three tasks are checked off. To see the full flow: finish the three-step setup, tap Amen on the morning prayer, then check off tasks on the Today tab.
+No sign-in is required and all of the user's data stays on the device. The app shows a Google AdMob banner above the tab bar; it hides while the morning prayer, setup or any settings sheet is open. Consent (UMP) and the App Tracking Transparency prompt appear before the first ad, and Settings has an Ad privacy choices button where required. The app schedules local reminder notifications every two hours between the user's chosen hours until the day's three tasks are checked off. To see the full flow: finish the three-step setup, tap Amen on the morning prayer, then check off tasks on the Today tab.
 
 ## Google Play Console
 
@@ -120,7 +124,9 @@ JOURNAL
 • Tag notes for your wife, kids, prayer, gratitude, or growth
 
 PRIVATE BY DESIGN
-No account. No ads. No tracking. Everything stays on your phone.
+No account. Your family's names, your tasks and your journal stay on your phone.
+
+The Gardener is free, supported by a small banner ad that never covers your morning prayer.
 
 Scripture quotations are from the World English Bible (public domain).
 
@@ -134,9 +140,15 @@ https://raw0522d1-wq.github.io/Claude-1/privacy.html
 
 ### Data safety
 
-No data collected · No data shared
+Collected and shared by Google AdMob: Device or other IDs, Approximate location, App interactions, Crash logs, Diagnostics (Advertising or marketing, Analytics, Fraud prevention). The app itself collects nothing else.
 
-_Play Console → App content → Data safety._
+_Play Console → App content → Data safety. Check Google's AdMob 'Google Play data disclosure' page as you fill it in._
+
+### Advertising ID
+
+Yes · Advertising or marketing
+
+_Play Console → App content → Advertising ID._
 
 ### Content rating
 
@@ -152,7 +164,7 @@ _Keeps the app out of the Families program requirements._
 
 ### Ads
 
-No, my app does not contain ads
+Yes, my app contains ads
 
 ## Screenshots
 

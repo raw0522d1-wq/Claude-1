@@ -20,6 +20,17 @@
   },
   "services": {
     "supportEmail": "hrwrightsolutions@gmail.com",
-    "siteUrl": "https://raw0522d1-wq.github.io/Claude-1/like-daniel/"
+    "siteUrl": "https://raw0522d1-wq.github.io/Claude-1/like-daniel/",
+    "firebase": {
+      "apiKey": "AIzaSyBT6baNDLvIxUlRma76OZvYn1mF2hrX7Q0",
+      "projectId": "like-daniel"
+    },
+    "admob": {
+      "iosAppId": "ca-app-pub-3149459498160502~4543730606",
+      "androidAppId": "ca-app-pub-3149459498160502~9965392330",
+      "iosBanner": "ca-app-pub-3149459498160502/8183913519",
+      "androidBanner": "ca-app-pub-3149459498160502/8758307781",
+      "testing": false
+    }
   }
 }

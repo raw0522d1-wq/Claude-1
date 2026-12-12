@@ -7,7 +7,26 @@
   "backgroundColorDark": "#0C1510",
   "accentColor": "#2A6743",
   "orientation": "portrait",
-  "plugins": ["@capacitor/local-notifications", "@capacitor/app"],
-  "googlePlay": { "track": "internal" },
-  "appStore": { "iPad": false }
+  "plugins": [
+    "@capacitor/local-notifications",
+    "@capacitor/app"
+  ],
+  "googlePlay": {
+    "track": "internal"
+  },
+  "appStore": {
+    "iPad": false
+  },
+  "services": {
+    "supportEmail": "hrwrightsolutions@gmail.com",
+    "siteUrl": "https://raw0522d1-wq.github.io/Claude-1/",
+    "admob": {
+      "iosAppId": "ca-app-pub-3149459498160502~9600936960",
+      "androidAppId": "ca-app-pub-3149459498160502~5557750172",
+      "iosBanner": "ca-app-pub-3149459498160502/6974773624",
+      "androidBanner": "ca-app-pub-3149459498160502/3362831674",
+      "testing": false,
+      "trackingText": "Your choice lets the small banner that keeps The Gardener free be more relevant to you. Your family's names and journal never leave your phone."
+    }
+  }
 }
