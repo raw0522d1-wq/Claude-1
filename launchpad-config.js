@@ -1,0 +1,1 @@
+window.LAUNCHPAD_CONFIG = window.LAUNCHPAD_CONFIG || {};
