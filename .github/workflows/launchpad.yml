@@ -237,6 +237,30 @@ jobs:
           test -d "$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app"
           echo "Archive ready"
 
+      # Ad and consent SDKs (Google Mobile Ads, UMP) come as vendor-signed binary frameworks. The unsigned archive keeps
+      # Google's signature on a copy Xcode has already trimmed, which App Store Connect rejects as "Invalid Signature".
+      # Static ones are already linked into the app, so they're dropped; dynamic ones lose the stale signature so the
+      # cloud signing step below signs them like the rest of the app.
+      - name: Prepare embedded frameworks for signing
+        run: |
+          FW="$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app/Frameworks"
+          [ -d "$FW" ] || { echo "No embedded frameworks"; exit 0; }
+          for f in "$FW"/*.framework; do
+            [ -d "$f" ] || continue
+            name=$(basename "$f" .framework); bin="$f/$name"
+            kind=$(file -b "$bin" 2>/dev/null || echo unknown)
+            echo "$name: $kind"
+            codesign -dv "$f" 2>&1 | grep -E "Authority|TeamIdentifier|Signature" | head -3 || true
+            if echo "$kind" | grep -qi "ar archive"; then
+              echo "  static, already linked into the app: removing the embedded copy"; rm -rf "$f"
+            else
+              codesign --remove-signature "$bin" 2>/dev/null || true
+              rm -rf "$f/_CodeSignature"
+              echo "  dynamic: old signature removed, cloud signing will sign it"
+            fi
+          done
+          ls -la "$FW" || true
+
       - name: Check App Store Connect
         id: asc
         if: env.HAS_ASC == 'true' && github.event.inputs.check_services != 'true'
