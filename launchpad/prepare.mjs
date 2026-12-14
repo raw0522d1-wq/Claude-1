@@ -192,7 +192,7 @@ if (platform === "ios") {
     if (!p.includes("ITSAppUsesNonExemptEncryption")) p = p.replace(/<dict>/, "<dict>\n\t<key>ITSAppUsesNonExemptEncryption</key>\n\t<false/>");
     if (portrait) p = p.replace(/(<key>UISupportedInterfaceOrientations<\/key>\s*<array>)[\s\S]*?(<\/array>)/, "$1\n\t\t<string>UIInterfaceOrientationPortrait</string>\n\t$2");
     if (admob) {
-      const why = (admob.trackingText || "Your choice lets ads in the free version be more relevant to you. Subscribers see no ads.").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+      const why = (admob.trackingText || "Your choice lets the ads in this app be more relevant to you.").replace(/&/g, "&amp;").replace(/</g, "&lt;");
       p = p.replace(/<dict>/, `<dict>\n\t<key>GADApplicationIdentifier</key>\n\t<string>${admob.iosAppId}</string>\n\t<key>NSUserTrackingUsageDescription</key>\n\t<string>${why}</string>\n\t<key>SKAdNetworkItems</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>SKAdNetworkIdentifier</key>\n\t\t\t<string>cstr6suwn9.skadnetwork</string>\n\t\t</dict>\n\t</array>`);
     }
     return p;
