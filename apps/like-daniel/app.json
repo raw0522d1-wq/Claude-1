@@ -31,10 +31,6 @@
       "iosBanner": "ca-app-pub-3149459498160502/8183913519",
       "androidBanner": "ca-app-pub-3149459498160502/8758307781",
       "testing": false
-    },
-    "revenuecat": {
-      "ios": "appl_nYlQYYdPeMKiwPByLkoCtJfTQVj",
-      "entitlement": "partner"
     }
   }
 }

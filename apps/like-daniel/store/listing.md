@@ -62,17 +62,15 @@ Choose when your day starts. Reminders come three times a day and skip any praye
 WHAT GOD IS REVEALING
 Write notes from each prayer and fast day. Search them and look back on what God has shown you. Your journal stays on your phone.
 
-PRAYER PARTNER (OPTIONAL SUBSCRIPTION)
+PRAYER PARTNER (FREE)
 Daniel asked his friends to seek God with him (Daniel 2:17–18). Prayer Partner lets you do the same:
-• Invite up to three partners with a code. They join free.
+• Invite up to three partners with a code
 • See which prayers your partner kept today, their streak and their fast day
 • Send a word of encouragement, pick a verse, or tap "I prayed for you"
 • Fast together: invite a partner to join your fast and see each other's day
 • Barnabas, your digital partner, sends a word from Scripture each morning, after you pray, on fast days and when you miss a day
-• No ads
 
-Prayer Partner is $4.99 a month in the US. Payment is charged to your Apple ID or Google Play account and renews automatically each month unless canceled at least 24 hours before the end of the period. Manage or cancel anytime in your account's subscription settings.
-The free version of Like Daniel shows ads.
+Like Daniel and Prayer Partner are free, supported by a small banner ad that never covers your prayers.
 
 Terms of Use: https://raw0522d1-wq.github.io/Claude-1/like-daniel/terms.html
 Privacy Policy: https://raw0522d1-wq.github.io/Claude-1/like-daniel/privacy.html
@@ -105,9 +103,7 @@ _Use your own name instead if you enroll as an individual._
 
 ### In-App Purchase
 
-Auto-renewable subscription · Group: Prayer Partner · Reference name: Prayer Partner Monthly · Product ID: likedaniel_partner_monthly · Duration: 1 month · Price: $4.99 · Display name: Prayer Partner · Description: Pray with partners, Barnabas, no ads
-
-_App Store Connect → your app → Monetization → Subscriptions. Add a screenshot of the Partner tab paywall for review, and attach the subscription to the app version before submitting._
+None. Prayer Partner is free. (The Prayer Partner Monthly subscription created in App Store Connect isn't used; don't attach it to a version.)
 
 ### Age rating
 
@@ -117,13 +113,13 @@ _Apple sets the age rating from these answers._
 
 ### App Privacy
 
-Data collected (not linked to tracking unless noted): Name (App Functionality) · Other User Content: partner messages (App Functionality) · User ID (App Functionality) · Purchase History (App Functionality) · from Google AdMob: Device ID (Third-Party Advertising; used for tracking only if the user allows tracking) · Coarse Location (Third-Party Advertising) · Product Interaction and Advertising Data (Third-Party Advertising, Analytics) · Crash and Performance Data (Analytics)
+Data collected (not linked to tracking unless noted): Name (App Functionality) · Other User Content: partner messages (App Functionality) · User ID (App Functionality) · from Google AdMob: Device ID (Third-Party Advertising; used for tracking only if the user allows tracking) · Coarse Location (Third-Party Advertising) · Product Interaction and Advertising Data (Third-Party Advertising, Analytics) · Crash and Performance Data (Analytics)
 
-_Name, messages, user ID and purchases are linked to the user's anonymous account. Check Google's AdMob App Store data disclosure page when you fill this in, since it lists exactly what the ads SDK collects._
+_Name, messages and user ID are linked to the user's anonymous account. Check Google's AdMob App Store data disclosure page when you fill this in, since it lists exactly what the ads SDK collects._
 
 ### Review notes (4000 max)
 
-No sign-in is required. Prayers, fasts and the journal stay on the device. Prayer Partner is an optional auto-renewable subscription ($4.99/month) on the Partner tab; subscribing removes ads. A subscriber creates an invite code (Partner → Create an invite code) and a second device enters it under 'Have a code from someone?'; the person who joins does not need to subscribe. Partners can remove each other (••• → Remove) and report messages (••• → Report a message). Barnabas is a built-in digital partner whose messages are pre-written Scripture encouragement, not a person or AI chat. The app schedules local reminder notifications three times a day, six hours apart, starting at the time the user chooses. Fasting is a spiritual practice here; the app shows a safety note advising users to talk with a doctor before a food fast. At sign-up the user chooses Men or Women; each has its own colors, focus areas and prayers. To see the full flow: choose Men or Women, then Pray and Fast like Daniel, pick a few focus areas, choose a fast, then mark a prayer as prayed on the Today tab.
+No sign-in is required. Prayers, fasts and the journal stay on the device. Prayer Partner is free for everyone on the Partner tab; there are no in-app purchases. The app shows a Google AdMob banner above the tab bar (consent and the App Tracking Transparency prompt appear before the first ad). A user creates an invite code (Partner → Create an invite code) and a second device enters it under 'Have a code from someone?'. Partners can remove each other (••• → Remove) and report messages (••• → Report a message). Barnabas is a built-in digital partner whose messages are pre-written Scripture encouragement, not a person or AI chat. The app schedules local reminder notifications three times a day, six hours apart, starting at the time the user chooses. Fasting is a spiritual practice here; the app shows a safety note advising users to talk with a doctor before a food fast. At sign-up the user chooses Men or Women; each has its own colors, focus areas and prayers. To see the full flow: choose Men or Women, then Pray and Fast like Daniel, pick a few focus areas, choose a fast, then mark a prayer as prayed on the Today tab.
 
 ## Google Play Console
 
@@ -179,17 +175,15 @@ Choose when your day starts. Reminders come three times a day and skip any praye
 WHAT GOD IS REVEALING
 Write notes from each prayer and fast day. Search them and look back on what God has shown you. Your journal stays on your phone.
 
-PRAYER PARTNER (OPTIONAL SUBSCRIPTION)
+PRAYER PARTNER (FREE)
 Daniel asked his friends to seek God with him (Daniel 2:17–18). Prayer Partner lets you do the same:
-• Invite up to three partners with a code. They join free.
+• Invite up to three partners with a code
 • See which prayers your partner kept today, their streak and their fast day
 • Send a word of encouragement, pick a verse, or tap "I prayed for you"
 • Fast together: invite a partner to join your fast and see each other's day
 • Barnabas, your digital partner, sends a word from Scripture each morning, after you pray, on fast days and when you miss a day
-• No ads
 
-Prayer Partner is $4.99 a month in the US. Payment is charged to your Apple ID or Google Play account and renews automatically each month unless canceled at least 24 hours before the end of the period. Manage or cancel anytime in your account's subscription settings.
-The free version of Like Daniel shows ads.
+Like Daniel and Prayer Partner are free, supported by a small banner ad that never covers your prayers.
 
 Terms of Use: https://raw0522d1-wq.github.io/Claude-1/like-daniel/terms.html
 Privacy Policy: https://raw0522d1-wq.github.io/Claude-1/like-daniel/privacy.html
@@ -206,7 +200,7 @@ https://raw0522d1-wq.github.io/Claude-1/like-daniel/privacy.html
 
 ### Data safety
 
-Collected: Name, Other user-generated content (partner messages), User IDs, Purchase history (all for App functionality, encrypted in transit, users can request deletion in the app) · Collected and shared by Google AdMob: Device or other IDs, Approximate location, App interactions, Crash logs, Diagnostics (Advertising or marketing, Analytics, Fraud prevention)
+Collected: Name, Other user-generated content (partner messages), User IDs (all for App functionality, encrypted in transit, users can request deletion in the app) · Collected and shared by Google AdMob: Device or other IDs, Approximate location, App interactions, Crash logs, Diagnostics (Advertising or marketing, Analytics, Fraud prevention)
 
 _Play Console → App content → Data safety. Check Google's AdMob 'Google Play data disclosure' page as you fill it in. Data deletion: users delete it in the app (Settings → Delete my partner account) or by emailing hrwrightsolutions@gmail.com._
 
@@ -215,12 +209,6 @@ _Play Console → App content → Data safety. Check Google's AdMob 'Google Play
 Yes · Advertising or marketing
 
 _Play Console → App content → Advertising ID._
-
-### Subscription
-
-Product ID: likedaniel_partner_monthly · Name: Prayer Partner · Base plan ID: monthly · Auto-renewing, 1 month · $4.99
-
-_Play Console → Monetize with Play → Products → Subscriptions. Create it after the first build with the billing library is uploaded._
 
 ### Health apps
 
