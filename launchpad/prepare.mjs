@@ -49,10 +49,12 @@ const bg = cfg.backgroundColor || "#FFFFFF";
 const bgDark = cfg.backgroundColorDark || bg;
 const accent = cfg.accentColor || "#2A6743";
 const services = cfg.services && typeof cfg.services === "object" ? cfg.services : {};
-const admob = services.admob && services.admob.iosAppId && services.admob.androidAppId ? services.admob : null;
+// AdMob is set up per platform: an app that ships on one store only needs that platform's app ID.
+const admobKey = platform === "ios" ? "iosAppId" : "androidAppId";
+const admob = services.admob && services.admob[admobKey] ? services.admob : null;
 const revenuecat = services.revenuecat && (services.revenuecat.ios || services.revenuecat.android) ? services.revenuecat : null;
-if (services.admob && !admob) problems.push('"services.admob" needs both "iosAppId" and "androidAppId" (AdMob app IDs look like ca-app-pub-1234567890123456~1234567890).');
-for (const k of ["iosAppId", "androidAppId"]) if (admob && !/^ca-app-pub-\d{16}~\d{10}$/.test(admob[k])) problems.push(`"services.admob.${k}" should look like ca-app-pub-1234567890123456~1234567890 (the app ID, with ~, not an ad unit ID with /).`);
+if (services.admob && !services.admob.iosAppId && !services.admob.androidAppId) problems.push('"services.admob" needs "iosAppId" and/or "androidAppId" (AdMob app IDs look like ca-app-pub-1234567890123456~1234567890).');
+for (const k of ["iosAppId", "androidAppId"]) if (admob && admob[k] && !/^ca-app-pub-\d{16}~\d{10}$/.test(admob[k])) problems.push(`"services.admob.${k}" should look like ca-app-pub-1234567890123456~1234567890 (the app ID, with ~, not an ad unit ID with /).`);
 if (problems.length) fail(`app.json needs fixing:\n  - ${problems.join("\n  - ")}`);
 const plugins = [...(Array.isArray(cfg.plugins) ? cfg.plugins : []), ...(revenuecat ? ["@revenuecat/purchases-capacitor@^15.1.0"] : []), ...(admob ? ["@capacitor-community/admob@^8.5.1"] : [])];
 const usesNotifications = plugins.some((p) => p.startsWith("@capacitor/local-notifications"));
