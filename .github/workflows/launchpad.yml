@@ -23,6 +23,10 @@ on:
         description: "Build-only check: add Google's test ad IDs and placeholder purchase keys, build, and upload nothing"
         type: boolean
         default: false
+      deliver_unsigned:
+        description: "No upload key in the secrets: hand the unsigned Google Play bundle to the play-delivery branch so it can be signed elsewhere"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -126,6 +130,7 @@ jobs:
             cp "$B/apk/release/app-release.apk" "$OUT/$APP-$VERSION.apk"
           else
             cp "$B/apk/debug/app-debug.apk" "$OUT/$APP-$VERSION-test.apk"
+            if [ -f "$B/bundle/release/app-release.aab" ]; then cp "$B/bundle/release/app-release.aab" "$OUT/$APP-$VERSION-unsigned.aab"; fi
           fi
           ls -la "$OUT"
           echo "dir=$OUT" >> "$GITHUB_OUTPUT"
@@ -175,6 +180,31 @@ jobs:
         if: steps.play.outcome == 'failure' && steps.play_draft.outcome == 'failure'
         run: exit 1
 
+
+  deliver:
+    name: Hand over the unsigned bundle · ${{ matrix.app }}
+    needs: [plan, android]
+    if: github.event.inputs.deliver_unsigned == 'true' && needs.plan.outputs.android == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    strategy:
+      matrix:
+        app: ${{ fromJson(needs.plan.outputs.apps) }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.app }}-android
+          path: out
+      - name: Push the bundle to the play-delivery branch
+        working-directory: out
+        run: |
+          ls -la
+          ls *-unsigned.aab >/dev/null
+          git init -q && git checkout -q -b play-delivery
+          git add ./*-unsigned.aab
+          git -c user.name=launchpad -c user.email=launchpad@users.noreply.github.com commit -qm "Unsigned Google Play bundle for ${{ matrix.app }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" play-delivery
   ios:
     name: App Store · ${{ matrix.app }}
     needs: plan
