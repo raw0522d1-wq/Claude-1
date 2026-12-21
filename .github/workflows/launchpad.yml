@@ -23,6 +23,10 @@ on:
         description: "Build-only check: add Google's test ad IDs and placeholder purchase keys, build, and upload nothing"
         type: boolean
         default: false
+      asc_status:
+        description: "Only report where each app stands in App Store Connect (builds nothing)"
+        type: boolean
+        default: false
       deliver_unsigned:
         description: "No upload key in the secrets: hand the unsigned Google Play bundle to the play-delivery branch so it can be signed elsewhere"
         type: boolean
@@ -60,7 +64,7 @@ jobs:
   android:
     name: Google Play · ${{ matrix.app }}
     needs: plan
-    if: needs.plan.outputs.apps != '[]' && needs.plan.outputs.android == 'true'
+    if: needs.plan.outputs.apps != '[]' && needs.plan.outputs.android == 'true' && github.event.inputs.asc_status != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
@@ -181,6 +185,22 @@ jobs:
         run: exit 1
 
 
+
+  status:
+    name: App Store Connect status
+    if: github.event.inputs.asc_status == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+        run: node launchpad/status.mjs
   deliver:
     name: Hand over the unsigned bundle · ${{ matrix.app }}
     needs: [plan, android]
@@ -208,7 +228,7 @@ jobs:
   ios:
     name: App Store · ${{ matrix.app }}
     needs: plan
-    if: needs.plan.outputs.apps != '[]' && needs.plan.outputs.ios == 'true'
+    if: (needs.plan.outputs.apps != '[]' && needs.plan.outputs.ios == 'true') && github.event.inputs.asc_status != 'true'
     # Apple requires the iOS 27 SDK (Xcode 27) for uploads from April 2027. GitHub's macos-26 image stays on
     # Xcode 26; Xcode 27 lives on its own image, selected with the xcode-27 label.
     runs-on: xcode-27
