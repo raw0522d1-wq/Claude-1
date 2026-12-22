@@ -1,6 +1,6 @@
 /* Faith for Everyday Life: shared app chrome for the library and every planner.
    Safe areas (the app draws under the status bar), the "Library" bar, room for the banner ad. */
-:root { color-scheme: light; --fe-safe-top: env(safe-area-inset-top, 0px); --fe-safe-bottom: env(safe-area-inset-bottom, 0px); }
+:root { color-scheme: light; --fe-safe-top: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px)); --fe-safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px)); }
 html { -webkit-text-size-adjust: 100%; }
 body { padding-bottom: var(--fe-safe-bottom); }
 html.fe-ad-on body { padding-bottom: calc(var(--ad-h, 50px) + var(--fe-safe-bottom) + 8px); }
