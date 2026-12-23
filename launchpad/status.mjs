@@ -20,6 +20,12 @@ for (const a of apps.data) {
   for (const s of sub.data) lines.push(`- review submission: ${s.attributes.state} (submitted ${s.attributes.submittedDate || "-"})`);
   const b = await get(`/v1/builds?filter[app]=${a.id}&sort=-uploadedDate&limit=3&fields[builds]=version,processingState,uploadedDate`);
   for (const x of b.data) lines.push(`- build ${x.attributes.version}: ${x.attributes.processingState}, uploaded ${x.attributes.uploadedDate}`);
+  const pr = await get(`/v1/appPriceSchedules/${a.id}/manualPrices?filter[territory]=USA&include=appPricePoint&fields[appPricePoints]=customerPrice&fields[appPrices]=startDate,endDate,appPricePoint`).catch((e) => ({ data: [], err: e.message }));
+  for (const x of pr.data) {
+    const pt = (pr.included || []).find((i) => i.id === x.relationships?.appPricePoint?.data?.id);
+    lines.push(`- price (USA): $${pt ? pt.attributes.customerPrice : "?"} from ${x.attributes.startDate || "start"} to ${x.attributes.endDate || "now on"}`);
+  }
+  if (!pr.data.length) lines.push(`- price (USA): none found ${pr.err || ""}`);
   lines.push("");
 }
 console.log(lines.join("\n"));
