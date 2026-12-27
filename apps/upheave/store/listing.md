@@ -18,16 +18,16 @@ Train at home or with weights, follow animated guides, and bring down six stone 
 
 Six stone giants stand between you and the High Gate. The only way past is to train.
 
-Upheave turns your workout into a battle. Follow the animated figure, finish your reps, and watch every one land. Miss a day and a shield covers you. Come back stronger and the plan gets harder with you.
+Upheave turns your workout into a battle. Pick a female or male figure, follow along, finish your reps, and watch every one land. Miss a day and a shield covers you. Come back stronger and the plan gets harder with you.
 
 WHAT YOU GET
 • A fitness assessment that sets your starting level and 4, 8 and 12 week targets
 • A weekly plan built for your goal, time, equipment and sore spots
-• 35 animated exercises with steps, common mistakes, slow motion, and easier and harder versions
+• 35 animated 3D exercises that light up the working muscles, with steps, common mistakes, slow motion, and easier and harder versions
 • A voice coach that counts reps and calls the next move
 • A strategy for fat loss, muscle, strength or endurance
 • A calorie and protein range with meal ideas, or no numbers at all if you prefer
-• Daily quests, streaks, levels, relics and kits to unlock
+• Daily quests, streaks, levels and relics to collect
 • A plan check that reviews your last four weeks and fixes weak spots
 
 NO EQUIPMENT NEEDED
@@ -82,7 +82,7 @@ Data Not Collected
 
 ### Review notes (4000 max)
 
-No sign-in is required. On first launch tap Build my hero, accept the defaults, and choose Look around first on the subscription screen to use the app without subscribing. The first battle and the whole exercise library (Moves tab) are free. The rest needs the auto-renewable subscription upheave_monthly: 1 month free for new subscribers, then $4.99 a month. The subscription screen shows the price, length, renewal terms, Restore purchase, Terms and Privacy; it opens from Hero > Start your free month. Hero > Manage or cancel opens the App Store subscription page.
+No sign-in is required. On first launch tap Build my hero, pick the Female or Male figure, accept the defaults, and choose Look around first on the subscription screen to use the app without subscribing. The first battle and the whole exercise library (Moves tab) are free. The rest needs the auto-renewable subscription upheave_monthly: 1 month free for new subscribers, then $4.99 a month. The subscription screen shows the price, length, renewal terms, Restore purchase, Terms and Privacy; it opens from Hero > Start your free month. Hero > Manage or cancel opens the App Store subscription page.
 
 Health information: the sources for the calorie, protein, activity, weight-loss pace and sleep guidance are listed with links under Hero > Sources, and are linked from the Fuel tab and the strategy page. The app never sets a calorie target below estimated resting burn, and gives no calorie or protein targets to people who report a health condition. It is for adults 18 and over and states that it is not medical advice.
 
@@ -102,16 +102,16 @@ Animated home and dumbbell workouts where every rep brings a giant down.
 
 Six stone giants stand between you and the High Gate. The only way past is to train.
 
-Upheave turns your workout into a battle. Follow the animated figure, finish your reps, and watch every one land. Miss a day and a shield covers you. Come back stronger and the plan gets harder with you.
+Upheave turns your workout into a battle. Pick a female or male figure, follow along, finish your reps, and watch every one land. Miss a day and a shield covers you. Come back stronger and the plan gets harder with you.
 
 WHAT YOU GET
 • A fitness assessment that sets your starting level and 4, 8 and 12 week targets
 • A weekly plan built for your goal, time, equipment and sore spots
-• 35 animated exercises with steps, common mistakes, slow motion, and easier and harder versions
+• 35 animated 3D exercises that light up the working muscles, with steps, common mistakes, slow motion, and easier and harder versions
 • A voice coach that counts reps and calls the next move
 • A strategy for fat loss, muscle, strength or endurance
 • A calorie and protein range with meal ideas, or no numbers at all if you prefer
-• Daily quests, streaks, levels, relics and kits to unlock
+• Daily quests, streaks, levels and relics to collect
 • A plan check that reviews your last four weeks and fixes weak spots
 
 NO EQUIPMENT NEEDED
