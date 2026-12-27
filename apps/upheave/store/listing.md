@@ -23,7 +23,7 @@ Upheave turns your workout into a battle. Pick a female or male figure, follow a
 WHAT YOU GET
 • A fitness assessment that sets your starting level and 4, 8 and 12 week targets
 • A weekly plan built for your goal, time, equipment and sore spots
-• 61 animated 3D exercises that light up the working muscles, with steps, common mistakes, slow motion, and easier and harder versions
+• 77 animated 3D exercises that light up the working muscles, with steps, common mistakes, slow motion, and easier and harder versions
 • A voice coach that counts reps and calls the next move
 • A strategy for fat loss, muscle, strength or endurance
 • A calorie and protein range with meal ideas, or no numbers at all if you prefer
@@ -34,7 +34,7 @@ NO EQUIPMENT NEEDED
 Train with your body, a wall, a chair and a backpack. Add dumbbells or a pull-up bar if you have them.
 
 GOT A GYM?
-Turn on Gym access for barbells, cables, leg press, lat pulldown, hip thrust, sled, ski and rowing machines and more. Every workout has at least 7 exercises of 10 or more reps.
+Turn on Gym access for barbells, cables, leg press, lat pulldown, hip thrust, sled, ski and rowing machines and more. Every workout has at least 7 exercises of 10 or more reps, and no two workout days are the same.
 
 PRIVATE
 No account and no ads. Your body and workout data stay on your phone.
@@ -110,7 +110,7 @@ Upheave turns your workout into a battle. Pick a female or male figure, follow a
 WHAT YOU GET
 • A fitness assessment that sets your starting level and 4, 8 and 12 week targets
 • A weekly plan built for your goal, time, equipment and sore spots
-• 61 animated 3D exercises that light up the working muscles, with steps, common mistakes, slow motion, and easier and harder versions
+• 77 animated 3D exercises that light up the working muscles, with steps, common mistakes, slow motion, and easier and harder versions
 • A voice coach that counts reps and calls the next move
 • A strategy for fat loss, muscle, strength or endurance
 • A calorie and protein range with meal ideas, or no numbers at all if you prefer
@@ -121,7 +121,7 @@ NO EQUIPMENT NEEDED
 Train with your body, a wall, a chair and a backpack. Add dumbbells or a pull-up bar if you have them.
 
 GOT A GYM?
-Turn on Gym access for barbells, cables, leg press, lat pulldown, hip thrust, sled, ski and rowing machines and more. Every workout has at least 7 exercises of 10 or more reps.
+Turn on Gym access for barbells, cables, leg press, lat pulldown, hip thrust, sled, ski and rowing machines and more. Every workout has at least 7 exercises of 10 or more reps, and no two workout days are the same.
 
 PRIVATE
 No account and no ads. Your body and workout data stay on your phone.
